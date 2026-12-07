@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نمایه فونت‌های فارسی و انگلیسی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121d2e;--panel2:#19263a;--ink:#f2f5fb;--muted:#a3aec1;--line:#293850;--accent:#998bff;--accent2:#6758e8;--soft:#292647;--green:#26bd85;--orange:#f4a642;--red:#ee6572;--shadow:0 18px 50px #0003;--font:Vazirmatn,"Vazir",Shabnam,"Segoe UI",Tahoma,sans-serif}
+[data-theme="light"]{color-scheme:light;--bg:#f3f5fa;--panel:#fff;--panel2:#f7f8fc;--ink:#182238;--muted:#718097;--line:#e1e6ef;--accent:#6255df;--accent2:#594bd0;--soft:#efedff;--shadow:0 15px 40px #23345a13}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.65}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--accent)}
+.shell{max-width:1200px;margin:0 auto;padding:22px}
+.header{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1200px;margin-inline:auto;background:var(--panel);border:1px solid var(--line);padding:16px 20px;border-radius:22px;box-shadow:var(--shadow)}
+.identity{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-cluster{display:flex;align-items:center;gap:5px;min-width:0;flex:0 0 auto}.titles{display:block;min-width:0;line-height:1.45}.titles h1{font-size:21px;margin:0;line-height:1.4}.titles p{display:block;margin:2px 0;color:var(--muted);font-size:13px}.brand-link{display:block;font-size:12px;color:var(--accent);text-decoration:none}.logo{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;font-size:38px;line-height:1}.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-inline-start:auto}
+.links-wrap{position:relative;display:inline-flex;align-items:center}.links-menu{position:absolute;top:calc(100% + 8px);inset-inline-start:0;z-index:20;min-width:190px;padding:7px;background:var(--panel);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);display:grid;gap:3px}.links-menu.hidden{display:none}.links-menu a{padding:9px 11px;border-radius:9px;text-decoration:none;white-space:nowrap;color:var(--ink)}.links-menu a:hover{background:var(--panel2);color:var(--accent)}
+.btn,.tab,.chip{border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:9px 13px;font-weight:650}.btn:hover,.tab:hover,.chip:hover{border-color:var(--accent)}.btn.primary,.tab.active{background:var(--accent2);color:#fff;border-color:transparent}
+a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}a.btn.primary{color:#fff}
+.nav{display:flex;gap:8px;overflow:auto;padding:15px 0}.tab{white-space:nowrap}.view{display:none}.view.active{display:block}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px;margin-bottom:16px}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.section-head h2{margin:0;font-size:20px}.tool-count{color:var(--muted);font-size:13px}
+.toolbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:16px 0}
+.field{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:11px;padding:10px 13px}.search{flex:1;min-width:110px}
+.view-switch{display:flex;gap:6px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}.chip{font-size:13px;padding:7px 11px}.chip.active{background:var(--soft);color:var(--accent);border-color:var(--accent)}
+.data-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:12px}
+.data-card{display:flex;flex-direction:column;overflow:hidden;overflow-wrap:break-word;word-break:break-word;border:1px solid var(--line);background:var(--panel2);border-radius:16px;padding:15px;min-width:0}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}.titlebox{min-width:0}.fname{margin:0;font-size:16px;font-weight:700}
+.sample{font-size:22px;line-height:1.9;margin:12px 0 4px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;min-height:3.6em;overflow-wrap:anywhere}.sample.dim{opacity:.45}
+.status{margin-bottom:8px}.meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.muted{color:var(--muted)}.small{font-size:12px}
+.t2 .sample{font-size:var(--ts,28px);min-height:2.4em}textarea.field{width:100%;resize:vertical;line-height:1.8;font-size:16px}input[type=range]{accent-color:var(--accent2);vertical-align:middle}.tools2{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.badge{display:inline-block;font-size:11px;padding:1px 8px;border-radius:99px;border:1px solid currentColor;font-weight:650}
+.bookmark{border:1px solid var(--line);border-radius:10px;background:var(--panel2);padding:5px 9px;font-size:19px}.bookmark.saved{color:#ffca45;background:#463b1d;border-color:#9b7927}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--panel2);border:1px solid var(--line);padding:10px 16px;border-radius:12px;display:none;z-index:12}
+.empty{padding:26px;text-align:center;color:var(--muted)}footer{text-align:center;color:var(--muted);padding:18px;font-size:12px}
+@media(max-width:640px){.shell{padding:12px}.header{flex-direction:column;align-items:stretch}.actions{margin-inline-start:0}.panel{padding:15px}.titles h1{font-size:17px}.data-grid{grid-template-columns:1fr}.search{flex-basis:100%}}
+</style>
+</head>
+<body>
+<div id="appFrame">
+<main class="shell">
+<header class="header">
+ <div class="identity"><div class="brand-cluster"><div class="logo">🔤</div></div>
+  <div class="titles"><h1 id="appTitle"></h1><p id="appSub"></p><a class="brand-link" id="brandLink" target="_blank" rel="noopener"></a></div></div>
+ <div class="actions"><button id="themeBtn" class="btn" title="تیره / روشن">🌙</button>
+  <div class="links-wrap"><button id="linksBtn" class="btn">🔗 پیوندها</button><div id="linksMenu" class="links-menu hidden"></div></div></div>
+</header>
+<nav class="nav"><button class="tab active" data-view="specimen">🔤 نمایه فونت‌ها</button><button class="tab" data-view="mytext">✍️ متن من</button></nav>
+
+<section id="specimen" class="view active"><div class="panel">
+ <div class="section-head"><h2>نمایه فونت‌ها</h2><span class="tool-count" id="count"></span></div>
+ <div class="toolbar">
+  <div class="view-switch lang-switch"><button class="btn" data-lang="fa">فارسی</button><button class="btn" data-lang="en">English</button></div>
+  <input class="field search" id="q" type="search" placeholder="جستجوی نام فونت…" autocomplete="off">
+  <select class="field" id="licSel"><option value="all">همهٔ مجوزها</option><option value="free">آزاد</option><option value="commercial">تجاری</option></select>
+  <button class="btn" id="favBtn">⭐ گلچین من</button>
+ </div>
+ <div class="chips" id="catChips"></div><div class="chips" id="subChips"></div>
+ <div id="cardsOutput"></div>
+</div></section>
+
+<section id="mytext" class="view"><div class="panel">
+ <div class="section-head"><h2>متن من</h2><span class="tool-count" id="count2"></span></div>
+ <div class="toolbar" style="margin-bottom:8px"><textarea id="myText" class="field" rows="2" dir="auto" placeholder="متن خودت را اینجا بنویس تا در همهٔ فونت‌های دسته ببینی…"></textarea></div>
+ <div class="toolbar">
+  <div class="view-switch lang-switch"><button class="btn" data-lang="fa">فارسی</button><button class="btn" data-lang="en">English</button></div>
+  <label class="tools2 muted small">اندازه <input type="range" id="sizeR" min="14" max="80" value="28"> <span id="sizeV">28</span></label>
+  <button class="btn" id="sampleBtn">جملهٔ نمونه</button>
+  <button class="btn" id="favBtn2">⭐ گلچین من</button>
+ </div>
+ <div class="chips" id="catChips2"></div><div class="chips" id="subChips2"></div>
+ <div id="textOutput" class="t2"></div>
+</div></section>
+<footer id="foot"></footer>
+</main>
+<div id="toast" class="toast"></div>
+</div>
+<script>
+(()=>{
+const B=/*__FONT_BUNDLE__*/null;
+if(!B){document.body.innerHTML='<p style="padding:30px">داده‌ها بارگذاری نشد؛ ابتدا build_fonts.py را اجرا کنید.</p>';return}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s||'').toLowerCase().replace(/ي/g,'ی').replace(/ك/g,'ک').trim();
+const lab=s=>String(s||'').replace(/^[▪•\s]+/,'').replace(/[:：\s]+$/,'');
+const CFG=B.app||{},LANGS=B.langs,SAMPLES=B.samples||{};
+const APP_ID=String(B.app_id||'font_specimen'),KEY=`fc_${APP_ID}_data`;
+function readStore(){try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');return o&&typeof o==='object'&&!Array.isArray(o)&&(!o.app_id||o.app_id===APP_ID)?o:{}}catch(_){return{}}}
+const S0=readStore();
+const state={lang:S0.lang==='en'?'en':'fa',cat:'all',sub:'all',q:'',lic:'all',fav:false,styleIdx:{},text:String(S0.text||''),size:+S0.size||28};
+const bookmarks=new Set(Array.isArray(S0.bookmarks)?S0.bookmarks:[]);
+function persist(){try{localStorage.setItem(KEY,JSON.stringify({app_id:APP_ID,version:1,lang:state.lang,bookmarks:[...bookmarks],text:state.text,size:state.size}))}catch(_){}}
+Object.values(LANGS).forEach(L=>L.fonts.forEach(f=>{f._q=norm(f.q)}));
+const byKey=new Map(),out=$('#cardsOutput'),out2=$('#textOutput');
+const keyOf=f=>state.lang+':'+f.id;
+let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(toastT);toastT=setTimeout(()=>t.style.display='none',2600)}
+
+/* ---------- font availability ---------- */
+const cv=document.createElement('canvas').getContext('2d');
+const tw=(font,t)=>{cv.font='72px '+font;return cv.measureText(t).width};
+function isInstalled(fam){const t=SAMPLES[state.lang]||'abc';const q='"'+fam.replace(/"/g,'')+'"';return['serif','sans-serif','monospace'].some(b=>tw(q+','+b,t)!==tw(b,t))}
+const gl={};
+function loadGoogle(fam){if(gl[fam])return gl[fam];
+ return gl[fam]=new Promise(res=>{const enc=encodeURIComponent(fam).replace(/%20/g,'+'),t=SAMPLES[state.lang]||'abc';
+  const mk=(u,fail)=>{const l=document.createElement('link');l.rel='stylesheet';l.href=u;
+   l.onload=()=>document.fonts.load('16px "'+fam+'"',t).then(r=>res(r.length>0)).catch(()=>res(false));
+   l.onerror=()=>{l.remove();fail()};document.head.appendChild(l)};
+  mk('https://fonts.googleapis.com/css2?family='+enc+':wght@400;700&display=swap',()=>mk('https://fonts.googleapis.com/css2?family='+enc+'&display=swap',()=>res(false)))})}
+const isG=f=>f.m==='web'&&f.wp==='google'&&f.wf;
+const famCache={};
+function ensure(f,st){const k=isG(f)?'g:'+f.wf:'l:'+st.f;if(famCache[k])return famCache[k];
+ return famCache[k]=isG(f)?loadGoogle(f.wf).then(ok=>ok?'live':(isInstalled(st.f)?'local':'missing')):Promise.resolve(isInstalled(st.f)?'local':'missing')}
+const stack=(f,st)=>(isG(f)?'"'+f.wf.replace(/"/g,'')+'",':'')+'"'+String(st.f).replace(/"/g,'')+'"';
+function hydrate(card){const k=card.dataset.k,f=byKey.get(k);if(!f)return;
+ const st=(f.st&&f.st[state.styleIdx[k]||0])||{f:f.n,w:400,i:0};
+ ensure(f,st).then(s=>{const el=card.querySelector('.sample'),tx=card.querySelector('.status');
+  if(s==='missing'){el.classList.add('dim');el.style.fontFamily=el.style.fontWeight=el.style.fontStyle='';tx.textContent=card.closest('.t2')&&card.querySelector('.row a')?'فونت روی سیستم شما نیست؛ برای تست با متن خودت از دکمه‌های پایین کارت (صفحهٔ فونت / خرید) استفاده کن':'پیش‌نمایش ندارد: فونت روی سیستم شما نیست'}
+  else{el.classList.remove('dim');el.style.fontFamily=stack(f,st);el.style.fontWeight=st.w;el.style.fontStyle=st.i?'italic':'normal';tx.textContent=s==='live'?'نمایش زنده (وب)':'از فونت نصب‌شده روی سیستم شما'}})}
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){obs.unobserve(e.target);hydrate(e.target)}}),{rootMargin:'300px'});
+
+/* ---------- rendering ---------- */
+function cardHTML(f,t2){
+ const k=keyOf(f),idx=state.styleIdx[k]||0,saved=bookmarks.has(k);
+ const meta=[f.eq&&f.eq.length?'≈ '+f.eq.join('، '):'',f.x?'+ '+f.x:'',f.by||''].filter(Boolean).join(' · ');
+ const lic={free:['آزاد','var(--green)'],commercial:['تجاری','var(--orange)'],personal:['شخصی','var(--red)']}[f.lic]||['مجوز نامشخص','var(--muted)'];
+ const chips=f.st&&f.st.length>1?`<div class="chips" style="margin:6px 0 0">${f.st.map((s,i)=>`<button class="chip${i===idx?' active':''}" data-style="${i}">${esc(s.l)}</button>`).join('')}</div>`:'';
+ const A=(u,c,t)=>u?`<a class="btn${c}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`:'';
+ const links=A(f.buy,' primary',t2?'🛒 صفحه خرید و تست':'🛒 خرید')+A(f.dl,'','⬇ دانلود')+A(f.wu,'','🔗 صفحه فونت');
+ return `<article class="data-card" data-k="${esc(k)}">
+<div class="card-top"><div class="titlebox"><h3 class="fname" dir="auto">${esc(f.n)}</h3>${meta?`<div class="muted small" dir="auto">${esc(meta)}</div>`:''}</div><button class="bookmark${saved?' saved':''}" data-bm title="افزودن به گلچین من">${saved?'★':'☆'}</button></div>
+<div class="sample dim" dir="${t2?'auto':state.lang==='fa'?'rtl':'ltr'}">${esc(t2?(state.text||SAMPLES[state.lang]||''):(SAMPLES[state.lang]||''))}</div>
+<div class="status muted small">در حال بارگذاری…</div>${chips}
+<div class="meta"><span class="badge" style="color:${lic[1]}" title="${esc(f.note||'')}">${lic[0]}</span>${f.add?'<span class="badge" style="color:var(--accent)">پیشنهادی</span>':''}</div>
+${links?`<div class="row">${links}</div>`:''}</article>`}
+
+function filtered(t2){const L=LANGS[state.lang],q=t2?'':norm(state.q),lc=t2?'all':state.lic;
+ return L.fonts.filter(f=>(state.cat==='all'||f.c===state.cat)&&(state.sub==='all'||f.s===state.sub)&&(lc==='all'||f.lic===lc)&&(!state.fav||bookmarks.has(keyOf(f)))&&(!q||f._q.includes(q)))}
+function renderChips(){const L=LANGS[state.lang],cnt={};L.fonts.forEach(f=>cnt[f.c]=(cnt[f.c]||0)+1);
+ $('#catChips').innerHTML=`<button class="chip${state.cat==='all'?' active':''}" data-cat="all">همه (${L.fonts.length})</button>`+L.categories.map(c=>`<button class="chip${state.cat===c.id?' active':''}" data-cat="${esc(c.id)}">${esc(lab(c.label))} (${cnt[c.id]||0})</button>`).join('');
+ const c=L.categories.find(x=>x.id===state.cat),sc={};L.fonts.filter(f=>f.c===state.cat).forEach(f=>sc[f.s]=(sc[f.s]||0)+1);
+ const subs=c&&c.subs&&c.subs.length>1?c.subs:[];
+ $('#subChips').innerHTML=subs.length?`<button class="chip${state.sub==='all'?' active':''}" data-sub="all">همهٔ زیردسته‌ها</button>`+subs.map(s=>`<button class="chip${state.sub===s.id?' active':''}" data-sub="${esc(s.id)}">${esc(lab(s.label))} (${sc[s.id]||0})</button>`).join(''):''}
+function render(){
+ const list=filtered(),favN=[...bookmarks].filter(k=>k.startsWith(state.lang+':')).length;
+ $('#count').textContent=list.length+' فونت';
+ $('#favBtn').textContent='⭐ گلچین من ('+favN+')';$('#favBtn').classList.toggle('primary',state.fav);
+ byKey.clear();
+ const empty=`<div class="empty">${state.fav?'گلچین شما در این زبان خالی است؛ با ☆ روی کارت‌ها فونت اضافه کنید.':'فونتی با این فیلتر پیدا نشد.'}</div>`;
+ const fill=(el,l,t2)=>{el.innerHTML=l.length?`<div class="data-grid">${l.map(f=>{byKey.set(keyOf(f),f);return cardHTML(f,t2)}).join('')}</div>`:empty;el.querySelectorAll('.data-card').forEach(c=>obs.observe(c))};
+ const list2=filtered(true);fill(out,list,false);fill(out2,list2,true);
+ $('#count2').textContent=list2.length+' فونت';$('#favBtn2').textContent=$('#favBtn').textContent;$('#favBtn2').classList.toggle('primary',state.fav)}
+function full(){renderChips();$('#catChips2').innerHTML=$('#catChips').innerHTML;$('#subChips2').innerHTML=$('#subChips').innerHTML;render();document.querySelectorAll('.lang-switch .btn').forEach(b=>b.classList.toggle('primary',b.dataset.lang===state.lang))}
+
+/* ---------- events ---------- */
+document.querySelectorAll('.lang-switch').forEach(s=>s.onclick=e=>{const b=e.target.closest('[data-lang]');if(!b||b.dataset.lang===state.lang)return;state.lang=b.dataset.lang;state.cat=state.sub='all';persist();full()});
+['#catChips','#catChips2'].forEach(id=>$(id).onclick=e=>{const b=e.target.closest('[data-cat]');if(!b)return;state.cat=b.dataset.cat;state.sub='all';full()});
+['#subChips','#subChips2'].forEach(id=>$(id).onclick=e=>{const b=e.target.closest('[data-sub]');if(!b)return;state.sub=b.dataset.sub;full()});
+let qT;$('#q').oninput=e=>{clearTimeout(qT);qT=setTimeout(()=>{state.q=e.target.value;render()},120)};
+$('#licSel').onchange=e=>{state.lic=e.target.value;render()};
+$('#favBtn').onclick=$('#favBtn2').onclick=()=>{state.fav=!state.fav;render()};
+function cardClick(e){const card=e.target.closest('.data-card');if(!card)return;const k=card.dataset.k,sel='.data-card[data-k="'+k.replace(/"/g,'')+'"]';
+ if(e.target.closest('[data-bm]')){const on=!bookmarks.has(k);on?bookmarks.add(k):bookmarks.delete(k);toast(on?'به گلچین من اضافه شد ⭐':'از گلچین من حذف شد');persist();
+  if(state.fav)return render();
+  document.querySelectorAll(sel+' [data-bm]').forEach(b=>{b.classList.toggle('saved',on);b.textContent=on?'★':'☆'});
+  $('#favBtn').textContent=$('#favBtn2').textContent='⭐ گلچین من ('+[...bookmarks].filter(x=>x.startsWith(state.lang+':')).length+')';return}
+ const sb=e.target.closest('[data-style]');if(sb){const i=+sb.dataset.style;state.styleIdx[k]=i;document.querySelectorAll(sel).forEach(c=>{c.querySelectorAll('[data-style]').forEach(x=>x.classList.toggle('active',+x.dataset.style===i));hydrate(c)})}}
+out.onclick=out2.onclick=cardClick;
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===t.dataset.view))});
+const root=document.documentElement;
+$('#themeBtn').onclick=()=>{const d=root.dataset.theme==='dark';root.dataset.theme=d?'light':'dark';$('#themeBtn').textContent=d?'☀️':'🌙'};
+const menu=$('#linksMenu');
+menu.innerHTML=(B.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.icon||'')} ${esc(l.title)}</a>`).join('');
+$('#linksBtn').onclick=e=>{e.stopPropagation();menu.classList.toggle('hidden')};
+document.addEventListener('click',e=>{if(!e.target.closest('.links-wrap'))menu.classList.add('hidden')});
+
+/* ---------- init ---------- */
+$('#appTitle').textContent=CFG.title||'';$('#appSub').textContent=CFG.subtitle||'';
+const bl=$('#brandLink');bl.textContent=(CFG.brand_name||'').trim();bl.href=CFG.brand_url||'#';
+$('#foot').textContent=(CFG.brand_name||'').trim();
+const mt=$('#myText'),sr=$('#sizeR');let tT;mt.value=state.text;sr.value=state.size;
+function updText(){const t=state.text||SAMPLES[state.lang]||'';out2.querySelectorAll('.sample').forEach(s=>s.textContent=t)}
+function setSize(){state.size=+sr.value;out2.style.setProperty('--ts',state.size+'px');$('#sizeV').textContent=state.size}
+mt.oninput=()=>{state.text=mt.value;updText();clearTimeout(tT);tT=setTimeout(persist,400)};
+sr.oninput=()=>{setSize();clearTimeout(tT);tT=setTimeout(persist,400)};
+$('#sampleBtn').onclick=()=>{state.text=SAMPLES[state.lang]||'';mt.value=state.text;updText();persist()};
+setSize();
+full();
+})();
+</script>
+</body>
+</html>

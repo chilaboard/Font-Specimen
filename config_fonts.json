@@ -1,0 +1,33 @@
+{
+  "app_id": "font_specimen",
+  "app": {
+    "title": "نمایه فونت‌های فارسی و انگلیسی",
+    "subtitle": "فونت‌یاب دسته‌بندی‌شده با گلچین شخصی",
+    "brand_name": " @chilaboard چیلابرد",
+    "brand_url": "https://t.me/chilaboard"
+  },
+  "links": [
+    {
+      "id": "github",
+      "title": "مخزن گیت‌هاب پروژه",
+      "icon": "🛠️",
+      "url": "https://github.com/chilaboard/Font-Specimen"
+    },
+    {
+      "id": "pdf",
+      "title": "دانلود نسخه چاپی PDF",
+      "icon": "🖨️",
+      "url": "https://github.com/chilaboard/Font-Specimen/tree/main/print"
+    },
+    {
+      "id": "support",
+      "title": "پشتیبانی و ارتباط با ما",
+      "icon": "💬",
+      "url": "https://t.me/Javad_Boorghani"
+    }
+  ],
+  "samples": {
+    "fa": "ژاله صبح زود با ذوق، آش گرم و کشک غلیظ پخت؛ چه ضیافتی! ۱۴۰۵",
+    "en": "The quick brown fox jumps over the lazy dog 0123456789"
+  }
+}
