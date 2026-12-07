@@ -1,0 +1,9 @@
+[fa] 164 fonts
+  categories: {'simple-modern-ui': 27, 'book-formal-text': 35, 'title-headline': 19, 'handwritten-calligraphic': 9, 'traditional-calligraphy': 29, 'fantasy-artistic-decorative': 45}
+  license: {'free': 26, 'unknown': 111, 'commercial': 26, 'personal': 1} | load mode: {'web': 14, 'local': 150}
+  needs_review: 130 | commercial w/o buy link: 12 | free w/o download/web link: 4
+
+[en] 290 fonts
+  categories: {'sans-serif': 84, 'serif': 69, 'display-heavy': 31, 'script-handwriting': 64, 'decorative': 26, 'monospace': 16}
+  license: {'commercial': 196, 'free': 91, 'unknown': 3} | load mode: {'local': 201, 'web': 89}
+  needs_review: 152 | commercial w/o buy link: 149 | free w/o download/web link: 0
