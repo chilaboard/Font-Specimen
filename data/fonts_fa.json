@@ -1,0 +1,3744 @@
+{
+  "meta": {
+    "lang": "fa",
+    "version": 1,
+    "source_pdf": "Font_Specimen_Persian.pdf",
+    "generated": "2026-12-07"
+  },
+  "categories": [
+    {
+      "id": "simple-modern-ui",
+      "label": "ساده، مدرن و رابط کاربری:",
+      "subs": [
+        {
+          "id": "modern-minimal-standard-ui",
+          "label": "مدرن، مینیمال و رابط کاربری استاندارد"
+        }
+      ]
+    },
+    {
+      "id": "book-formal-text",
+      "label": "کتابی، رسمی و متنی:",
+      "subs": [
+        {
+          "id": "book-text-formal-naskh",
+          "label": "نسخ کتابی، متنی و رسمی"
+        }
+      ]
+    },
+    {
+      "id": "title-headline",
+      "label": "تیتر و سرتیتر:",
+      "subs": [
+        {
+          "id": "thick-press-headlines",
+          "label": "تیترهای ضخیم و سرتیترهای مطبوعاتی"
+        }
+      ]
+    },
+    {
+      "id": "handwritten-calligraphic",
+      "label": "دستنویس و تحریری:",
+      "subs": [
+        {
+          "id": "simple-pen-handwriting",
+          "label": "دستخط ساده، خودکار و تحریری"
+        }
+      ]
+    },
+    {
+      "id": "traditional-calligraphy",
+      "label": "خوشنویسی سنتی و اصیل:",
+      "subs": [
+        {
+          "id": "nastaliq-shekasteh",
+          "label": "نستعلیق و شکسته نستعلیق"
+        },
+        {
+          "id": "thuluth-artistic-naskh",
+          "label": "ثلث و نسخ هنری"
+        },
+        {
+          "id": "ruqaa-arabic-decorative",
+          "label": "رقعه و سبک عربی-تزئینی"
+        },
+        {
+          "id": "kufic-modern-geometric",
+          "label": "کوفی و هندسی مدرن"
+        }
+      ]
+    },
+    {
+      "id": "fantasy-artistic-decorative",
+      "label": "فانتزی، هنری و تزئینی:",
+      "subs": [
+        {
+          "id": "hollow-shadow-framed",
+          "label": "توخالی، سایهدار و قابدار"
+        },
+        {
+          "id": "fantasy-artistic-display",
+          "label": "فانتزی، هنری و نمایشی"
+        }
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "id": "vazir",
+      "name": "Vazir",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Vazir", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Vazir", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Vazir", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Vazir", "weight": 700, "italic": true }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1 (deprecated in favor of Vazirmatn)",
+      "web": {
+        "provider": "jsdelivr",
+        "family": "Vazir",
+        "url": "https://github.com"
+      },
+      "download_url": "https://github.com",
+      "buy_url": null,
+      "foundry": "Saber Rastikerdar",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "samim",
+      "name": "Samim",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": "FD",
+      "styles": [
+        { "label": "Regular", "css_family": "Samim", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Samim", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Samim", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Samim", "weight": 700, "italic": true }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+        "provider": "jsdelivr",
+        "family": "Samim",
+        "url": "https://github.com"
+      },
+      "download_url": "https://github.com",
+      "buy_url": null,
+      "foundry": "Saber Rastikerdar",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "shabnam",
+      "name": "Shabnam",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Shabnam", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Shabnam", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Shabnam", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Shabnam", "weight": 700, "italic": true }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+        "provider": "jsdelivr",
+        "family": "Shabnam",
+        "url": "https://github.com"
+      },
+      "download_url": "https://github.com",
+      "buy_url": null,
+      "foundry": "Saber Rastikerdar",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "b-yekan",
+      "name": "B Yekan",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": ["IRYekan", "MSYekan"],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "B Yekan", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Yekan", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Yekan", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Yekan", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": "Borna Rayaneh",
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "greta-arabic",
+      "name": "Greta Arabic",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Greta Arabic", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Greta Arabic", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Greta Arabic", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Greta Arabic", "weight": 700, "italic": true }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via Typotheque",
+      "web": { "provider": null, "family": "Greta Arabic", "url": null },
+      "download_url": null,
+      "buy_url": "https://typotheque.com",
+      "foundry": "Typotheque",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": "Light · Medium",
+      "styles": [
+        { "label": "Regular", "css_family": "Dubai", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Dubai", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Dubai", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Dubai", "weight": 700, "italic": true }
+      ],
+      "license": "free",
+      "license_note": "Free for commercial and personal use (Dubai Font License / Monotype)",
+      "web": { "provider": null, "family": "Dubai", "url": null },
+      "download_url": "https://dubaifont.com",
+      "buy_url": null,
+      "foundry": "Monotype / Government of Dubai",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "iransans",
+      "name": "IRANSans",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": "UltraLight · Light · Medium",
+      "styles": [
+        { "label": "Regular", "css_family": "IRANSans", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "IRANSans", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "IRANSans", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "IRANSans", "weight": 700, "italic": true }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via FontIran",
+      "web": { "provider": null, "family": "IRANSans", "url": null },
+      "download_url": null,
+      "buy_url": "https://fontiran.com",
+      "foundry": "Moslem Ebrahimi (FontIran)",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "b-traffic",
+      "name": "B Traffic",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": ["IRTerafik"],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "B Traffic", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Traffic", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Traffic", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Traffic", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": "Borna Rayaneh",
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "graphik-arabic-medium",
+      "name": "Graphik Arabic Medium",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": "Bold",
+      "styles": [
+        { "label": "Regular", "css_family": "Graphik Arabic Medium", "weight": 500, "italic": false },
+        { "label": "Italic", "css_family": "Graphik Arabic Medium", "weight": 500, "italic": true },
+Use code with caution.
+{ "label": "Bold", "css_family": "Graphik Arabic Medium", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Graphik Arabic Medium", "weight": 700, "italic": true }
+],
+"license": "commercial",
+"license_note": "Commercial license via Commercial Type",
+"web": { "provider": null, "family": "Graphik Arabic", "url": null },
+"download_url": null,
+"buy_url": "commercialtype.com",
+"foundry": "Commercial Type",
+"added_from": "pdf",
+"needs_review": false
+},
+{
+"id": "sahel",
+"name": "Sahel",
+"category": "simple-modern-ui",
+"sub": "modern-minimal-standard-ui",
+"equivalents": [],
+"extra": "Black",
+"styles": [
+{ "label": "Regular", "css_family": "Sahel", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Sahel", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Sahel", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Sahel", "weight": 700, "italic": true }
+],
+"license": "free",
+"license_note": "SIL Open Font License 1.1",
+"web": {
+"provider": "jsdelivr",
+"family": "Sahel",
+"url": "github.com"
+},
+"download_url": "github.com",
+"buy_url": null,
+"foundry": "Saber Rastikerdar",
+"added_from": "pdf",
+"needs_review": false
+},
+{
+"id": "dana",
+"name": "Dana",
+"category": "simple-modern-ui",
+"sub": "modern-minimal-standard-ui",
+"equivalents": [],
+"extra": "(+12)",
+"styles": [
+{ "label": "Regular", "css_family": "Dana", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Dana", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Dana", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Dana", "weight": 700, "italic": true }
+],
+"license": "commercial",
+"license_note": "Commercial license via FontIran",
+"web": { "provider": null, "family": "Dana", "url": null },
+"download_url": null,
+"buy_url": "fontiran.com",
+"foundry": "Moslem Ebrahimi (FontIran)",
+"added_from": "pdf",
+"needs_review": false
+},
+{
+"id": "b-koodak",
+"name": "B Koodak",
+"category": "simple-modern-ui",
+"sub": "modern-minimal-standard-ui",
+"equivalents": ["IRKoodak"],
+"extra": "Outline",
+"styles": [
+{ "label": "Regular", "css_family": "B Koodak", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Koodak", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Koodak", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Koodak", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-homa",
+"name": "B Homa",
+"category": "simple-modern-ui",
+"sub": "modern-minimal-standard-ui",
+"equivalents": ["IRHoma"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Homa", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Homa", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Homa", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Homa", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "iraban",
+"name": "IRAban",
+"category": "simple-modern-ui",
+"sub": "modern-minimal-standard-ui",
+"equivalents": ["FDK_aban"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "IRAban", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "IRAban", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "IRAban", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "IRAban", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "IR-series derivative font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-nazanin",
+"name": "B Nazanin",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": ["IRNazanin", "MSNazanin"],
+"extra": "Outline",
+"styles": [
+{ "label": "Regular", "css_family": "B Nazanin", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Nazanin", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Nazanin", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Nazanin", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-lotus",
+"name": "B Lotus",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": ["IRLotus"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Lotus", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Lotus", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Lotus", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Lotus", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-mitra",
+"name": "B Mitra",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": ["IRMitra"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Mitra", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Mitra", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Mitra", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Mitra", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-zar",
+"name": "B Zar",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": ["IRZar"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Zar", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Zar", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Zar", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Zar", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-yagut",
+"name": "B Yagut",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": ["IRYakout"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Yagut", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Yagut", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Yagut", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Yagut", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+    {
+      "id": "b-badr",
+      "name": "B Badr",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": ["IRBadr"],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "B Badr", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Badr", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Badr", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Badr", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": "Borna Rayaneh",
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "b-compset",
+      "name": "B Compset",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": ["IRCompset"],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "B Compset", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Compset", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Compset", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Compset", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": "Borna Rayaneh",
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "b-ferdosi",
+      "name": "B Ferdosi",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": ["IRFerdosi"],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "B Ferdosi", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Ferdosi", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Ferdosi", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Ferdosi", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": "Borna Rayaneh",
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "b-shiraz",
+      "name": "B Shiraz",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": ["IRShiraz"],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "B Shiraz", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Shiraz", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Shiraz", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Shiraz", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": "Borna Rayaneh",
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "b-mashhad",
+      "name": "B Mashhad",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": ["IRMashhad"],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "B Mashhad", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Mashhad", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Mashhad", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Mashhad", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": "Borna Rayaneh",
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "b-karim",
+      "name": "B Karim",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "B Karim", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Karim", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Karim", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Karim", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": "Borna Rayaneh",
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "irnaskh",
+      "name": "IRNaskh",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "IRNaskh", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "IRNaskh", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "IRNaskh", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "IRNaskh", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "IR-series derivative font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "irnarges",
+      "name": "IRNarges",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "IRNarges", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "IRNarges", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "IRNarges", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "IRNarges", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "IR-series derivative font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "irnazli",
+      "name": "IRNazli",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "IRNazli", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "IRNazli", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "IRNazli", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "IRNazli", "weight": 700, "italic": true }
+      ],
+      "license": "free",
+      "license_note": "GNU GPL (FarsiWeb Persian fonts collection)",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": "https://sourceforge.net",
+      "buy_url": null,
+      "foundry": "FarsiWeb",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "irpooya",
+      "name": "IRPooya",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "IRPooya", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "IRPooya", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "IRPooya", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "IRPooya", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "IR-series derivative font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "irkhorasan",
+      "name": "IRKhorasan",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "IRKhorasan", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "IRKhorasan", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "IRKhorasan", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "IRKhorasan", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "IR-series derivative font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "b-roya",
+      "name": "B Roya",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+Use code with caution.
+"equivalents": ["IRRoya"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Roya", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Roya", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Roya", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Roya", "weight": 700, "italic": true }
+],
+"license": "free",
+"license_note": "GNU GPL (FarsiWeb Roya derivative by Borna Rayaneh)",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": "https://sourceforge.net",
+"buy_url": null,
+"foundry": "FarsiWeb / Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": false
+},
+{
+"id": "b-baran",
+"name": "B Baran",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": ["IRBaran"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Baran", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Baran", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Baran", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Baran", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-sara",
+"name": "B Sara",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Sara", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Sara", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Sara", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Sara", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-salamat",
+"name": "B Salamat",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Salamat", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Salamat", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Salamat", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Salamat", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "parastoo-print",
+"name": "Parastoo Print",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Parastoo Print", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Parastoo Print", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Parastoo Print", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Parastoo Print", "weight": 700, "italic": true }
+],
+"license": "free",
+"license_note": "SIL Open Font License 1.1",
+"web": {
+"provider": "jsdelivr",
+"family": "Parastoo",
+"url": "https://github.com"
+},
+"download_url": "https://github.com",
+"buy_url": null,
+"foundry": "Saber Rastikerdar",
+"added_from": "pdf",
+"needs_review": false
+},
+{
+"id": "b-davat",
+"name": "B Davat",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": ["IRDavat"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Davat", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Davat", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Davat", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Davat", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "adobe-arabic",
+"name": "Adobe Arabic",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Adobe Arabic", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Adobe Arabic", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Adobe Arabic", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Adobe Arabic", "weight": 700, "italic": true }
+],
+"license": "commercial",
+"license_note": "Included with Adobe Creative Cloud / Adobe Fonts",
+"web": { "provider": null, "family": "adobe-arabic", "url": "adobe.com" },
+"download_url": null,
+"buy_url": "adobe.com",
+"foundry": "Adobe (Tim Holloway)",
+"added_from": "pdf",
+"needs_review": false
+},
+    {
+      "id": "arabic-typesetting",
+      "name": "Arabic Typesetting",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Arabic Typesetting", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Arabic Typesetting", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Arabic Typesetting", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Arabic Typesetting", "weight": 700, "italic": true }
+      ],
+      "license": "commercial",
+      "license_note": "Included with Windows; commercial licensing via Monotype",
+      "web": { "provider": null, "family": "Arabic Typesetting", "url": null },
+      "download_url": null,
+      "buy_url": "https://microsoft.com",
+      "foundry": "Microsoft / Mamoun Sakkal, Paul Nelson, John Hudson",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "simplified-arabic",
+      "name": "Simplified Arabic",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": "Fixed",
+      "styles": [
+        { "label": "Regular", "css_family": "Simplified Arabic", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Simplified Arabic", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Simplified Arabic", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Simplified Arabic", "weight": 700, "italic": true }
+      ],
+      "license": "commercial",
+      "license_note": "Included with Windows; commercial licensing via Monotype",
+      "web": { "provider": null, "family": "Simplified Arabic", "url": null },
+      "download_url": null,
+      "buy_url": "https://microsoft.com",
+      "foundry": "Microsoft / Monotype",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "traditional-arabic",
+      "name": "Traditional Arabic",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Traditional Arabic", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Traditional Arabic", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Traditional Arabic", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Traditional Arabic", "weight": 700, "italic": true }
+      ],
+      "license": "commercial",
+      "license_note": "Included with Windows; commercial licensing via Monotype",
+      "web": { "provider": null, "family": "Traditional Arabic", "url": null },
+      "download_url": null,
+      "buy_url": "https://microsoft.com",
+      "foundry": "Microsoft / Monotype",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "sakkal-majalla",
+      "name": "Sakkal Majalla",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Sakkal Majalla", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Sakkal Majalla", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Sakkal Majalla", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Sakkal Majalla", "weight": 700, "italic": true }
+      ],
+      "license": "commercial",
+      "license_note": "Included with Windows; commercial licensing via Sakkal Design / Monotype",
+      "web": { "provider": null, "family": "Sakkal Majalla", "url": null },
+      "download_url": null,
+      "buy_url": "https://microsoft.com",
+      "foundry": "Mamoun Sakkal / Microsoft",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "microsoft-uighur",
+      "name": "Microsoft Uighur",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Microsoft Uighur", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Microsoft Uighur", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Microsoft Uighur", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Microsoft Uighur", "weight": 700, "italic": true }
+      ],
+      "license": "commercial",
+      "license_note": "Included with Windows; commercial licensing via Monotype",
+      "web": { "provider": null, "family": "Microsoft Uighur", "url": null },
+      "download_url": null,
+      "buy_url": "https://microsoft.com",
+      "foundry": "Microsoft",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "mj-saadi",
+      "name": "Mj_Saadi",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": "Bold · Ultra",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Saadi", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Saadi", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Saadi", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Saadi", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-typographer",
+      "name": "Mj_Typographer",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": "Book · Bold · Heavy",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Typographer", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Typographer", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Typographer", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Typographer", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-casablanca",
+      "name": "Mj_Casablanca",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": "Light · Heavy",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Casablanca", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Casablanca", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Casablanca", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Casablanca", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "b-titr",
+      "name": "B Titr",
+      "category": "title-headline",
+      "sub": "thick-press-headlines",
+      "equivalents": ["IRTitr"],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "B Titr", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Titr", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Titr", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Titr", "weight": 700, "italic": true }
+      ],
+      "license": "free",
+      "license_note": "GNU GPL (FarsiWeb Titr derivative by Borna Rayaneh)",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": "https://sourceforge.net",
+      "buy_url": null,
+      "foundry": "FarsiWeb / Borna Rayaneh",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "lalezar",
+      "name": "Lalezar",
+      "category": "title-headline",
+      "sub": "thick-press-headlines",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Lalezar", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Lalezar", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Lalezar", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Lalezar", "weight": 700, "italic": true }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+        "provider": "google",
+        "family": "Lalezar",
+        "url": "https://google.com"
+      },
+      "download_url": "https://github.com",
+      "buy_url": null,
+      "foundry": "Borna Izadpanah",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "b-nikoo",
+      "name": "B Nikoo",
+      "category": "title-headline",
+      "sub": "thick-press-headlines",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+Use code with caution.
+{ "label": "Regular", "css_family": "B Nikoo", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Nikoo", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Nikoo", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Nikoo", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-sahar",
+"name": "B Sahar",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Sahar", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Sahar", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Sahar", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Sahar", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-mah",
+"name": "B Mah",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Mah", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Mah", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Mah", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Mah", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "irmomtaz",
+"name": "IRMomtaz",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "IRMomtaz", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "IRMomtaz", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "IRMomtaz", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "IRMomtaz", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "IR-series derivative font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "diba",
+"name": "Diba",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Diba", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Diba", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Diba", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Diba", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Unclear official distributor/license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "ordibehesht",
+"name": "Ordibehesht",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Ordibehesht", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Ordibehesht", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Ordibehesht", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Ordibehesht", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Unclear official distributor/license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "iramir",
+"name": "IRAmir",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "IRAmir", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "IRAmir", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "IRAmir", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "IRAmir", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "IR-series derivative font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "irentezar",
+"name": "IREntezar",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "IREntezar", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "IREntezar", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "IREntezar", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "IREntezar", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "IR-series derivative font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "karbalaei",
+"name": "Karbalaei",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Karbalaei", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Karbalaei", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Karbalaei", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Karbalaei", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Unclear official distributor/license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mj-tehran",
+"name": "Mj_Tehran",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Tehran", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Tehran", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Tehran", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Tehran", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mj-matin",
+"name": "Mj_Matin",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Matin", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Matin", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Matin", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Matin", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mj-newspaper",
+"name": "Mj_Newspaper",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Newspaper", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Newspaper", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Newspaper", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Newspaper", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mj-sahafa",
+"name": "Mj_Sahafa",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Sahafa", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Sahafa", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Sahafa", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Sahafa", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mj-egypt",
+"name": "Mj_Egypt",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Egypt", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Egypt", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Egypt", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Egypt", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mj-lebanon",
+"name": "Mj_Lebanon",
+"category": "title-headline",
+"sub": "thick-press-headlines",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Lebanon", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Lebanon", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Lebanon", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Lebanon", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+    {
+      "id": "irdast-nevis",
+      "name": "IRDast Nevis",
+      "category": "handwritten-calligraphic",
+      "sub": "simple-pen-handwriting",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "IRDast Nevis", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "IRDast Nevis", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "IRDast Nevis", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "IRDast Nevis", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "IR-series derivative font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-ghalam-1",
+      "name": "Mj_Ghalam-1",
+      "category": "handwritten-calligraphic",
+      "sub": "simple-pen-handwriting",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Ghalam-1", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Ghalam-1", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Ghalam-1", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Ghalam-1", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-ghalam-2",
+      "name": "Mj_Ghalam-2",
+      "category": "handwritten-calligraphic",
+      "sub": "simple-pen-handwriting",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Ghalam-2", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Ghalam-2", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Ghalam-2", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Ghalam-2", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "a-bad-khat2",
+      "name": "A-bad kh@t2",
+      "category": "handwritten-calligraphic",
+      "sub": "simple-pen-handwriting",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "A-bad kh@t2", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "A-bad kh@t2", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "A-bad kh@t2", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "A-bad kh@t2", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Unclear official distributor/license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "leyla",
+      "name": "leyla",
+      "category": "handwritten-calligraphic",
+      "sub": "simple-pen-handwriting",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "leyla", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "leyla", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "leyla", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "leyla", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Unclear official distributor/license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mrt-faraz",
+      "name": "MRT_Faraz",
+      "category": "handwritten-calligraphic",
+      "sub": "simple-pen-handwriting",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "MRT_Faraz", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "MRT_Faraz", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "MRT_Faraz", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "MRT_Faraz", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "MRT-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-sayeh-1",
+      "name": "Mj_Sayeh-1",
+      "category": "handwritten-calligraphic",
+      "sub": "simple-pen-handwriting",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Sayeh-1", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Sayeh-1", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Sayeh-1", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Sayeh-1", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-sayeh-2",
+      "name": "Mj_Sayeh-2",
+      "category": "handwritten-calligraphic",
+      "sub": "simple-pen-handwriting",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Sayeh-2", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Sayeh-2", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Sayeh-2", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Sayeh-2", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-sayeh-3",
+      "name": "Mj_Sayeh-3",
+      "category": "handwritten-calligraphic",
+      "sub": "simple-pen-handwriting",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Sayeh-3", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Sayeh-3", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Sayeh-3", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Sayeh-3", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "irannastaliq",
+      "name": "IranNastaliq",
+      "category": "traditional-calligraphy",
+      "sub": "nastaliq-shekasteh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "IranNastaliq", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "IranNastaliq", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "IranNastaliq", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "IranNastaliq", "weight": 700, "italic": true }
+      ],
+      "license": "free",
+      "license_note": "Free for use (Supreme Council of Information and Communication Technology of Iran)",
+      "web": { "provider": null, "family": "IranNastaliq", "url": null },
+      "download_url": "https://fontiran.com",
+      "buy_url": null,
+      "foundry": "SCICT Iran",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "noto-nastaliq-urdu",
+      "name": "Noto Nastaliq Urdu",
+      "category": "traditional-calligraphy",
+      "sub": "nastaliq-shekasteh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Noto Nastaliq Urdu", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Noto Nastaliq Urdu", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Noto Nastaliq Urdu", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Noto Nastaliq Urdu", "weight": 700, "italic": true }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+        "provider": "google",
+        "family": "Noto Nastaliq Urdu",
+        "url": "https://google.com"
+      },
+      "download_url": "https://google.com",
+      "buy_url": null,
+      "foundry": "Google",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+Use code with caution.
+{
+"id": "urdu-typesetting",
+"name": "Urdu Typesetting",
+"category": "traditional-calligraphy",
+"sub": "nastaliq-shekasteh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Urdu Typesetting", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Urdu Typesetting", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Urdu Typesetting", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Urdu Typesetting", "weight": 700, "italic": true }
+],
+"license": "commercial",
+"license_note": "Included with Windows; commercial licensing via Monotype",
+"web": { "provider": null, "family": "Urdu Typesetting", "url": null },
+"download_url": null,
+"buy_url": "microsoft.com",
+"foundry": "Microsoft / Monotype",
+"added_from": "pdf",
+"needs_review": false
+},
+{
+"id": "shekasteh-beta",
+"name": "Shekasteh_Beta",
+"category": "traditional-calligraphy",
+"sub": "nastaliq-shekasteh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Shekasteh_Beta", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Shekasteh_Beta", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Shekasteh_Beta", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Shekasteh_Beta", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Beta release font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "dima-shekasteh-free",
+"name": "Dima Shekasteh Free",
+"category": "traditional-calligraphy",
+"sub": "nastaliq-shekasteh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Dima Shekasteh Free", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Dima Shekasteh Free", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Dima Shekasteh Free", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Dima Shekasteh Free", "weight": 700, "italic": true }
+],
+"license": "personal",
+"license_note": "Free version by Dima Font; commercial use requires paid license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Dima Font",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "persian-kereshmeh",
+"name": "Persian-kereshmeh",
+"category": "traditional-calligraphy",
+"sub": "nastaliq-shekasteh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Persian-kereshmeh", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Persian-kereshmeh", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Persian-kereshmeh", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Persian-kereshmeh", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Unclear official distributor/license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mola",
+"name": "Mola",
+"category": "traditional-calligraphy",
+"sub": "nastaliq-shekasteh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mola", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mola", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mola", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mola", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Unclear official distributor/license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-thulth",
+"name": "B thulth",
+"category": "traditional-calligraphy",
+"sub": "thuluth-artistic-naskh",
+"equivalents": [],
+"extra": "B thulth3",
+"styles": [
+{ "label": "Regular", "css_family": "B thulth", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B thulth", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B thulth", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B thulth", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "decotype-thuluth-2",
+"name": "DecoType Thuluth 2",
+"category": "traditional-calligraphy",
+"sub": "thuluth-artistic-naskh",
+"equivalents": ["DecoTypeThuluthII"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "DecoType Thuluth 2", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "DecoType Thuluth 2", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "DecoType Thuluth 2", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "DecoType Thuluth 2", "weight": 700, "italic": true }
+],
+"license": "commercial",
+"license_note": "Commercial license via DecoType / WinSoft",
+"web": { "provider": null, "family": "DecoType Thuluth 2", "url": null },
+"download_url": null,
+"buy_url": "decotype.com",
+"foundry": "DecoType",
+"added_from": "pdf",
+"needs_review": false
+},
+{
+"id": "a-thuluth",
+"name": "A Thuluth",
+"category": "traditional-calligraphy",
+"sub": "thuluth-artistic-naskh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "A Thuluth", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "A Thuluth", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "A Thuluth", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "A Thuluth", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "A-series font; unclear official distributor/license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "ir-sols",
+"name": "IR Sols",
+"category": "traditional-calligraphy",
+"sub": "thuluth-artistic-naskh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "IR Sols", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "IR Sols", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "IR Sols", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "IR Sols", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "IR-series derivative font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "winsoft-thuluth-pro",
+"name": "WinSoft Thuluth Pro",
+"category": "traditional-calligraphy",
+"sub": "thuluth-artistic-naskh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "WinSoft Thuluth Pro", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "WinSoft Thuluth Pro", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "WinSoft Thuluth Pro", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "WinSoft Thuluth Pro", "weight": 700, "italic": true }
+],
+"license": "commercial",
+"license_note": "Bundled with Adobe ME / WinSoft International",
+"web": { "provider": null, "family": "WinSoft Thuluth Pro", "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "WinSoft International",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "irmaryam",
+"name": "IRMaryam",
+"category": "traditional-calligraphy",
+"sub": "thuluth-artistic-naskh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "IRMaryam", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "IRMaryam", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "IRMaryam", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "IRMaryam", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "IR-series derivative font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "aref-ruqaa",
+"name": "Aref Ruqaa",
+"category": "traditional-calligraphy",
+"sub": "ruqaa-arabic-decorative",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Aref Ruqaa", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Aref Ruqaa", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Aref Ruqaa", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Aref Ruqaa", "weight": 700, "italic": true }
+],
+"license": "free",
+"license_note": "SIL Open Font License 1.1",
+"web": {
+"provider": "google",
+"family": "Aref Ruqaa",
+"url": "google.com"
+},
+"download_url": "google.com",
+"buy_url": null,
+"foundry": "Khaled Hosny / Abdullah Aref",
+"added_from": "pdf",
+"needs_review": false
+},
+{
+"id": "b-arabic-style",
+"name": "B Arabic Style",
+"category": "traditional-calligraphy",
+"sub": "ruqaa-arabic-decorative",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Arabic Style", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Arabic Style", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Arabic Style", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Arabic Style", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-fantezy",
+"name": "B Fantezy",
+"category": "traditional-calligraphy",
+"sub": "ruqaa-arabic-decorative",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Fantezy", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Fantezy", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Fantezy", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Fantezy", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-sepideh",
+"name": "B Sepideh",
+"category": "traditional-calligraphy",
+"sub": "ruqaa-arabic-decorative",
+"equivalents": [],
+"extra": "Outline",
+"styles": [
+{ "label": "Regular", "css_family": "B Sepideh", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Sepideh", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Sepideh", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Sepideh", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mj-zohal",
+"name": "Mj_Zohal",
+"category": "traditional-calligraphy",
+"sub": "ruqaa-arabic-decorative",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Zohal", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Zohal", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Zohal", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Zohal", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "aldhabi",
+"name": "Aldhabi",
+"category": "traditional-calligraphy",
+"sub": "ruqaa-arabic-decorative",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Aldhabi", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Aldhabi", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Aldhabi", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Aldhabi", "weight": 700, "italic": true }
+],
+"license": "commercial",
+"license_note": "Included with Windows; commercial licensing via Monotype",
+"web": { "provider": null, "family": "Aldhabi", "url": null },
+"download_url": null,
+"buy_url": "microsoft.com",
+"foundry": "Microsoft / Tim Holloway",
+"added_from": "pdf",
+"needs_review": false
+},
+    {
+      "id": "reem-kufi",
+      "name": "Reem Kufi",
+      "category": "traditional-calligraphy",
+      "sub": "kufic-modern-geometric",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Reem Kufi", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Reem Kufi", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Reem Kufi", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Reem Kufi", "weight": 700, "italic": true }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+        "provider": "google",
+        "family": "Reem Kufi",
+        "url": "https://google.com"
+      },
+      "download_url": "https://google.com",
+      "buy_url": null,
+      "foundry": "Khaled Hosny",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "kigelia-arabic",
+      "name": "Kigelia Arabic",
+      "category": "traditional-calligraphy",
+      "sub": "kufic-modern-geometric",
+      "equivalents": [],
+      "extra": "Light",
+      "styles": [
+        { "label": "Regular", "css_family": "Kigelia Arabic", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Kigelia Arabic", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Kigelia Arabic", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Kigelia Arabic", "weight": 700, "italic": true }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via JamraPatel / Microsoft",
+      "web": { "provider": null, "family": "Kigelia Arabic", "url": null },
+      "download_url": null,
+      "buy_url": "https://jamrapatel.com",
+      "foundry": "JamraPatel",
+      "added_from": "pdf",
+      "needs_review": false
+    },
+    {
+      "id": "mj-samra",
+      "name": "Mj_Samra",
+      "category": "traditional-calligraphy",
+      "sub": "kufic-modern-geometric",
+      "equivalents": [],
+      "extra": "Lt",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Samra", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Samra", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Samra", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Samra", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-tunisia",
+      "name": "Mj_Tunisia",
+      "category": "traditional-calligraphy",
+      "sub": "kufic-modern-geometric",
+      "equivalents": [],
+      "extra": "Lt · Bold",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Tunisia", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Tunisia", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Tunisia", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Tunisia", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-promoter",
+      "name": "Mj_Promoter",
+      "category": "traditional-calligraphy",
+      "sub": "kufic-modern-geometric",
+      "equivalents": [],
+      "extra": "Lt · Md",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Promoter", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Promoter", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Promoter", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Promoter", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-liner-print-out",
+      "name": "Mj_Liner Print-out",
+      "category": "traditional-calligraphy",
+      "sub": "kufic-modern-geometric",
+      "equivalents": [],
+      "extra": "Light · Mj_Liner Screen · Mj_Liner Screen Bd · Mj_Liner XL · Mj_Liner XXL",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Liner Print-out", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Liner Print-out", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Liner Print-out", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Liner Print-out", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-moshfegh",
+      "name": "Mj_Moshfegh",
+      "category": "traditional-calligraphy",
+      "sub": "kufic-modern-geometric",
+      "equivalents": [],
+      "extra": "Bold",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Moshfegh", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Moshfegh", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Moshfegh", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Moshfegh", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-cordoba",
+      "name": "Mj_Cordoba",
+      "category": "traditional-calligraphy",
+      "sub": "kufic-modern-geometric",
+      "equivalents": [],
+      "extra": "Outline",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Cordoba", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Cordoba", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Cordoba", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Cordoba", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-granada",
+      "name": "Mj_Granada",
+      "category": "traditional-calligraphy",
+      "sub": "kufic-modern-geometric",
+      "equivalents": [],
+      "extra": "Outline · Shade",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Granada", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Granada", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Granada", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Granada", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "b-niki-outline",
+      "name": "B Niki Outline",
+      "category": "fantasy-artistic-decorative",
+      "sub": "hollow-shadow-framed",
+      "equivalents": [],
+      "extra": "B Niki Shadow · B Niki Border",
+      "styles": [
+        { "label": "Regular", "css_family": "B Niki Outline", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Niki Outline", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Niki Outline", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Niki Outline", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": "Borna Rayaneh",
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "b-majid-shadow",
+      "name": "B Majid Shadow",
+      "category": "fantasy-artistic-decorative",
+      "sub": "hollow-shadow-framed",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "B Majid Shadow", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "B Majid Shadow", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "B Majid Shadow", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "B Majid Shadow", "weight": 700, "italic": true }
+      ],
+Use code with caution.
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-tawfig-outline",
+"name": "B Tawfig Outline",
+"category": "fantasy-artistic-decorative",
+"sub": "hollow-shadow-framed",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Tawfig Outline", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Tawfig Outline", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Tawfig Outline", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Tawfig Outline", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-kaj",
+"name": "B Kaj",
+"category": "fantasy-artistic-decorative",
+"sub": "hollow-shadow-framed",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Kaj", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Kaj", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Kaj", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Kaj", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-rose",
+"name": "B Rose",
+"category": "fantasy-artistic-decorative",
+"sub": "hollow-shadow-framed",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Rose", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Rose", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Rose", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Rose", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-zaman",
+"name": "B Zaman",
+"category": "fantasy-artistic-decorative",
+"sub": "hollow-shadow-framed",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Zaman", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Zaman", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Zaman", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Zaman", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-elm",
+"name": "B Elm",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": "Border",
+"styles": [
+{ "label": "Regular", "css_family": "B Elm", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Elm", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Elm", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Elm", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-bardiya",
+"name": "B Bardiya",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Bardiya", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Bardiya", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Bardiya", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Bardiya", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-aseman",
+"name": "B Aseman",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Aseman", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Aseman", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Aseman", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Aseman", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-hamid",
+"name": "B Hamid",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Hamid", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Hamid", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Hamid", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Hamid", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "irzeytoon",
+"name": "IRZeytoon",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "IRZeytoon", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "IRZeytoon", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "IRZeytoon", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "IRZeytoon", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "IR-series derivative font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "andalus",
+"name": "Andalus",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Andalus", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Andalus", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Andalus", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Andalus", "weight": 700, "italic": true }
+],
+"license": "commercial",
+"license_note": "Included with Windows; commercial licensing via Monotype",
+"web": { "provider": null, "family": "Andalus", "url": null },
+"download_url": null,
+"buy_url": "microsoft.com",
+"foundry": "Microsoft / Monotype",
+"added_from": "pdf",
+"needs_review": false
+},
+{
+"id": "b-esfehan",
+"name": "B Esfehan",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Esfehan", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Esfehan", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Esfehan", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Esfehan", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-elham",
+"name": "B Elham",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": ["IRElham"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Elham", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Elham", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Elham", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Elham", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-farnaz",
+"name": "B Farnaz",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": ["IRFarnaz"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Farnaz", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Farnaz", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Farnaz", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Farnaz", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-arshia",
+"name": "B Arshia",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": ["IRArshia"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Arshia", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Arshia", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Arshia", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Arshia", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-tabassom",
+"name": "B Tabassom",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": ["IRTabassom"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Tabassom", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Tabassom", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Tabassom", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Tabassom", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-shadi",
+"name": "B Shadi",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Shadi", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Shadi", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Shadi", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Shadi", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-kamran",
+"name": "B Kamran",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": ["IRKamran"],
+"extra": "Outline",
+"styles": [
+{ "label": "Regular", "css_family": "B Kamran", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Kamran", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Kamran", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Kamran", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-nasim",
+"name": "B Nasim",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Nasim", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Nasim", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Nasim", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Nasim", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-helal",
+"name": "B Helal",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Helal", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Helal", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Helal", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Helal", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-narenj",
+"name": "B Narenj",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Narenj", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Narenj", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Narenj", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Narenj", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-setareh",
+"name": "B Setareh",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Setareh", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Setareh", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Setareh", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Setareh", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-kidnap",
+"name": "B Kidnap",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Kidnap", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Kidnap", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Kidnap", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Kidnap", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "cinema",
+"name": "Cinema",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Cinema", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Cinema", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Cinema", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Cinema", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Unclear official distributor/license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "dimabaloo",
+"name": "DimaBaloo",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "DimaBaloo", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "DimaBaloo", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "DimaBaloo", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "DimaBaloo", "weight": 700, "italic": true }
+],
+"license": "commercial",
+"license_note": "Commercial font by Dima Font",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Dima Font",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "dimabina",
+"name": "DimaBina",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "DimaBina", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "DimaBina", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "DimaBina", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "DimaBina", "weight": 700, "italic": true }
+],
+"license": "commercial",
+"license_note": "Commercial font by Dima Font",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Dima Font",
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "poonak",
+"name": "Poonak",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Poonak", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Poonak", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Poonak", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Poonak", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Unclear official distributor/license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "virgoul",
+"name": "Virgoul",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Virgoul", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Virgoul", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Virgoul", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Virgoul", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Unclear official distributor/license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "b-sina",
+"name": "B Sina",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": ["IRSina"],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "B Sina", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "B Sina", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "B Sina", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "B Sina", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Borna Rayaneh legacy B-series font; unclear redistribution license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": "Borna Rayaneh",
+"added_from": "pdf",
+"needs_review": true
+},
+    {
+      "id": "mj-afaaq",
+      "name": "Mj_Afaaq",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Afaaq", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Afaaq", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Afaaq", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Afaaq", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-jordan",
+      "name": "Mj_Jordan",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Jordan", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Jordan", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Jordan", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Jordan", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-sudan",
+      "name": "Mj_Sudan",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": "Bold",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Sudan", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Sudan", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Sudan", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Sudan", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-qatar",
+      "name": "Mj_Qatar",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Qatar", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Qatar", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Qatar", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Qatar", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-jamshid",
+      "name": "Mj_Jamshid",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Jamshid", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Jamshid", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Jamshid", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Jamshid", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-bomba",
+      "name": "Mj_Bomba",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Bomba", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Bomba", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Bomba", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Bomba", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-mandana",
+      "name": "Mj_Mandana",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Mandana", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Mandana", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Mandana", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Mandana", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-freehand",
+      "name": "Mj_Freehand",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Freehand", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Freehand", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Freehand", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Freehand", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-beirut",
+      "name": "Mj_Beirut",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": "Light · Lt X3 · Md · Hd · Heading",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Beirut", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Beirut", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Beirut", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Beirut", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-vanilla",
+      "name": "Mj_Vanilla",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": "Ultra Light",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Vanilla", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Vanilla", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Vanilla", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Vanilla", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-bita",
+      "name": "Mj_Bita",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": "Bold",
+      "styles": [
+        { "label": "Regular", "css_family": "Mj_Bita", "weight": 400, "italic": false },
+        { "label": "Italic", "css_family": "Mj_Bita", "weight": 400, "italic": true },
+        { "label": "Bold", "css_family": "Mj_Bita", "weight": 700, "italic": false },
+        { "label": "Bold Italic", "css_family": "Mj_Bita", "weight": 700, "italic": true }
+      ],
+      "license": "unknown",
+      "license_note": "Mj-series collection font; unclear official license",
+      "web": { "provider": null, "family": null, "url": null },
+      "download_url": null,
+      "buy_url": null,
+      "foundry": null,
+      "added_from": "pdf",
+      "needs_review": true
+    },
+    {
+      "id": "mj-dalal",
+      "name": "Mj_Dalal",
+      "category": "fantasy-artistic-decorative",
+      "sub": "fantasy-artistic-display",
+      "equivalents": [],
+      "extra": "Text · St",
+Use code with caution.
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Dalal", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Dalal", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Dalal", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Dalal", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mj-digital-arabia",
+"name": "Mj_Digital Arabia",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": "LT · XL",
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Digital Arabia", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Digital Arabia", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Digital Arabia", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Digital Arabia", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mj-parand",
+"name": "Mj_Parand",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Parand", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Parand", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Parand", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Parand", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+{
+"id": "mj-takhteh",
+"name": "Mj_Takhteh",
+"category": "fantasy-artistic-decorative",
+"sub": "fantasy-artistic-display",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mj_Takhteh", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Mj_Takhteh", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Mj_Takhteh", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Mj_Takhteh", "weight": 700, "italic": true }
+],
+"license": "unknown",
+"license_note": "Mj-series collection font; unclear official license",
+"web": { "provider": null, "family": null, "url": null },
+"download_url": null,
+"buy_url": null,
+"foundry": null,
+"added_from": "pdf",
+"needs_review": true
+},
+    {
+      "id": "yekan-bakh",
+      "name": "Yekan Bakh",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Yekan Bakh", "weight": 400, "italic": false },
+        { "label": "Bold", "css_family": "Yekan Bakh", "weight": 700, "italic": false }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via FontIran",
+      "web": { "provider": null, "family": "Yekan Bakh", "url": null },
+      "download_url": null,
+      "buy_url": "https://fontiran.com",
+      "foundry": "Reza Bakhtiari (FontIran)",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "kalameh",
+      "name": "Kalameh",
+      "category": "title-headline",
+      "sub": "thick-press-headlines",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Kalameh", "weight": 400, "italic": false },
+        { "label": "Bold", "css_family": "Kalameh", "weight": 700, "italic": false }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via FontIran",
+      "web": { "provider": null, "family": "Kalameh", "url": null },
+      "download_url": null,
+      "buy_url": "https://fontiran.com",
+      "foundry": "Majid Karimi (FontIran)",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "pelak",
+      "name": "Pelak",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Pelak", "weight": 400, "italic": false },
+        { "label": "Bold", "css_family": "Pelak", "weight": 700, "italic": false }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via FontIran",
+      "web": { "provider": null, "family": "Pelak", "url": null },
+      "download_url": null,
+      "buy_url": "https://fontiran.com",
+      "foundry": "Reza Bakhtiari (FontIran)",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "rokh",
+      "name": "Rokh",
+      "category": "title-headline",
+      "sub": "thick-press-headlines",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Rokh", "weight": 400, "italic": false },
+        { "label": "Bold", "css_family": "Rokh", "weight": 700, "italic": false }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via FontIran",
+      "web": { "provider": null, "family": "Rokh", "url": null },
+      "download_url": null,
+      "buy_url": "https://fontiran.com",
+      "foundry": "Majid Karimi (FontIran)",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "peyda",
+      "name": "Peyda",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Peyda", "weight": 400, "italic": false },
+        { "label": "Bold", "css_family": "Peyda", "weight": 700, "italic": false }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via FontIran",
+      "web": { "provider": null, "family": "Peyda", "url": null },
+      "download_url": null,
+      "buy_url": "https://fontiran.com",
+      "foundry": "Nasir Udin (FontIran)",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Aria", "weight": 400, "italic": false },
+        { "label": "Bold", "css_family": "Aria", "weight": 700, "italic": false }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via FontIran",
+      "web": { "provider": null, "family": "Aria", "url": null },
+      "download_url": null,
+      "buy_url": "https://fontiran.com",
+      "foundry": "Hamed Ghasemi (FontIran)",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "tajrid",
+      "name": "Tajrid",
+      "category": "traditional-calligraphy",
+      "sub": "kufic-modern-geometric",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Tajrid", "weight": 400, "italic": false },
+        { "label": "Bold", "css_family": "Tajrid", "weight": 700, "italic": false }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via FontIran",
+      "web": { "provider": null, "family": "Tajrid", "url": null },
+      "download_url": null,
+      "buy_url": "https://fontiran.com",
+      "foundry": "FontIran",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "noura",
+      "name": "Noura",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Noura", "weight": 400, "italic": false },
+        { "label": "Bold", "css_family": "Noura", "weight": 700, "italic": false }
+      ],
+      "license": "commercial",
+      "license_note": "Commercial license via FontIran",
+      "web": { "provider": null, "family": "Noura", "url": null },
+      "download_url": null,
+      "buy_url": "https://fontiran.com",
+      "foundry": "FontIran",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "vazirmatn",
+      "name": "Vazirmatn",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Vazirmatn", "weight": 400, "italic": false },
+        { "label": "Bold", "css_family": "Vazirmatn", "weight": 700, "italic": false }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+        "provider": "google",
+        "family": "Vazirmatn",
+        "url": "https://google.com"
+      },
+      "download_url": "https://github.com",
+      "buy_url": null,
+      "foundry": "Saber Rastikerdar",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "estedad",
+      "name": "Estedad",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Estedad", "weight": 400, "italic": false },
+        { "label": "Bold", "css_family": "Estedad", "weight": 700, "italic": false }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+        "provider": "jsdelivr",
+        "family": "Estedad",
+        "url": "https://github.com"
+      },
+      "download_url": "https://github.com",
+      "buy_url": null,
+      "foundry": "Amin Abedi",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "gandom",
+      "name": "Gandom",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Gandom", "weight": 400, "italic": false }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+        "provider": "jsdelivr",
+        "family": "Gandom",
+        "url": "https://github.com"
+      },
+      "download_url": "https://github.com",
+      "buy_url": null,
+      "foundry": "Saber Rastikerdar",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "tanha",
+      "name": "Tanha",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Tanha", "weight": 400, "italic": false }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+        "provider": "jsdelivr",
+        "family": "Tanha",
+        "url": "https://github.com"
+      },
+      "download_url": "https://github.com",
+      "buy_url": null,
+      "foundry": "Saber Rastikerdar",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "nahid",
+      "name": "Nahid",
+      "category": "book-formal-text",
+      "sub": "book-text-formal-naskh",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Nahid", "weight": 400, "italic": false }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+        "provider": "jsdelivr",
+        "family": "Nahid",
+        "url": "https://github.com"
+      },
+      "download_url": "https://github.com",
+      "buy_url": null,
+      "foundry": "Saber Rastikerdar",
+      "added_from": "research",
+      "needs_review": false
+    },
+    {
+      "id": "behdad",
+      "name": "Behdad",
+      "category": "simple-modern-ui",
+      "sub": "modern-minimal-standard-ui",
+      "equivalents": [],
+      "extra": null,
+      "styles": [
+        { "label": "Regular", "css_family": "Behdad", "weight": 400, "italic": false }
+      ],
+      "license": "free",
+      "license_note": "SIL Open Font License 1.1",
+      "web": {
+"provider": "jsdelivr",
+"family": "Behdad",
+"url": "github.com"
+},
+"download_url": "github.com",
+"buy_url": null,
+"foundry": "Saleh Souzanchi",
+"added_from": "research",
+"needs_review": false
+},
+{
+"id": "mikhak",
+"name": "Mikhak",
+"category": "simple-modern-ui",
+"sub": "modern-minimal-standard-ui",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Mikhak", "weight": 400, "italic": false },
+{ "label": "Bold", "css_family": "Mikhak", "weight": 700, "italic": false }
+],
+"license": "free",
+"license_note": "SIL Open Font License 1.1",
+"web": {
+"provider": "jsdelivr",
+"family": "Mikhak",
+"url": "github.com"
+},
+"download_url": "github.com",
+"buy_url": null,
+"foundry": "Amin Abedi",
+"added_from": "research",
+"needs_review": false
+},
+{
+"id": "noto-naskh-arabic",
+"name": "Noto Naskh Arabic",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Noto Naskh Arabic", "weight": 400, "italic": false },
+{ "label": "Bold", "css_family": "Noto Naskh Arabic", "weight": 700, "italic": false }
+],
+"license": "free",
+"license_note": "SIL Open Font License 1.1",
+"web": {
+"provider": "google",
+"family": "Noto Naskh Arabic",
+"url": "google.com"
+},
+"download_url": "google.com",
+"buy_url": null,
+"foundry": "Google",
+"added_from": "research",
+"needs_review": false
+},
+{
+"id": "noto-sans-arabic",
+"name": "Noto Sans Arabic",
+"category": "simple-modern-ui",
+"sub": "modern-minimal-standard-ui",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Noto Sans Arabic", "weight": 400, "italic": false },
+{ "label": "Bold", "css_family": "Noto Sans Arabic", "weight": 700, "italic": false }
+],
+"license": "free",
+"license_note": "SIL Open Font License 1.1",
+"web": {
+"provider": "google",
+"family": "Noto Sans Arabic",
+"url": "google.com"
+},
+"download_url": "google.com",
+"buy_url": null,
+"foundry": "Google",
+"added_from": "research",
+"needs_review": false
+},
+{
+"id": "ibm-plex-sans-arabic",
+"name": "IBM Plex Sans Arabic",
+"category": "simple-modern-ui",
+"sub": "modern-minimal-standard-ui",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "IBM Plex Sans Arabic", "weight": 400, "italic": false },
+{ "label": "Bold", "css_family": "IBM Plex Sans Arabic", "weight": 700, "italic": false }
+],
+"license": "free",
+"license_note": "SIL Open Font License 1.1",
+"web": {
+"provider": "google",
+"family": "IBM Plex Sans Arabic",
+"url": "google.com"
+},
+"download_url": "github.com",
+"buy_url": null,
+"foundry": "IBM",
+"added_from": "research",
+"needs_review": false
+},
+{
+"id": "cairo",
+"name": "Cairo",
+"category": "simple-modern-ui",
+"sub": "modern-minimal-standard-ui",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Cairo", "weight": 400, "italic": false },
+{ "label": "Bold", "css_family": "Cairo", "weight": 700, "italic": false }
+],
+"license": "free",
+"license_note": "SIL Open Font License 1.1",
+"web": {
+"provider": "google",
+"family": "Cairo",
+"url": "google.com"
+},
+"download_url": "google.com",
+"buy_url": null,
+"foundry": "Mohamed Gaber",
+"added_from": "research",
+"needs_review": false
+},
+{
+"id": "amiri",
+"name": "Amiri",
+"category": "book-formal-text",
+"sub": "book-text-formal-naskh",
+"equivalents": [],
+"extra": null,
+"styles": [
+{ "label": "Regular", "css_family": "Amiri", "weight": 400, "italic": false },
+{ "label": "Italic", "css_family": "Amiri", "weight": 400, "italic": true },
+{ "label": "Bold", "css_family": "Amiri", "weight": 700, "italic": false },
+{ "label": "Bold Italic", "css_family": "Amiri", "weight": 700, "italic": true }
+],
+"license": "free",
+"license_note": "SIL Open Font License 1.1",
+"web": {
+"provider": "google",
+"family": "Amiri",
+"url": "google.com"
+},
+"download_url": "google.com",
+"buy_url": null,
+"foundry": "Khaled Hosny",
+"added_from": "research",
+"needs_review": false
+}
+]
+}
