@@ -132,7 +132,7 @@
       "buy_url": "https://www.myfonts.com/collections/abadi-font-monotype-imaging",
       "foundry": "Monotype (Ong Chong Wah)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "abel",
@@ -224,7 +224,7 @@
       "buy_url": "https://store.typenetwork.com/foundry/monotype/fonts/agency-fb",
       "foundry": "Font Bureau (David Berlow)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "aller",
@@ -270,7 +270,7 @@
       "buy_url": "https://www.daltonmaag.com/library/aller",
       "foundry": "Dalton Maag",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "aptos",
@@ -362,7 +362,7 @@
       "buy_url": "https://www.myfonts.com/collections/arial-font-monotype-imaging",
       "foundry": "Monotype (Robin Nicholas, Patricia Saunders)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "arial-rounded-mt-bold",
@@ -408,7 +408,7 @@
       "buy_url": "https://www.myfonts.com/collections/arial-rounded-mt-font-monotype-imaging",
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "asap",
@@ -494,9 +494,9 @@
       "web": {
         "provider": "google",
         "family": "Atkinson Hyperlegible Next",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Atkinson+Hyperlegible+Next"
       },
-      "download_url": "brailleinstitute.org",
+      "download_url": "https://brailleinstitute.org/freefont/",
       "buy_url": null,
       "foundry": "Braille Institute / Applied Design Works",
       "added_from": "pdf",
@@ -543,10 +543,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Linotype (Adrian Frutiger, Akira Kobayashi)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "bahnschrift",
@@ -589,10 +589,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Aaron Bell)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "barlow",
@@ -632,9 +632,9 @@
       "web": {
         "provider": "google",
         "family": "Barlow",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Barlow"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Barlow",
       "buy_url": null,
       "foundry": "Jeremy Tribby",
       "added_from": "pdf",
@@ -681,10 +681,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "typenetwork.com",
+      "buy_url": null,
       "foundry": "Font Bureau (David Berlow)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "bierstadt",
@@ -727,10 +727,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Steve Matteson)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "biome",
@@ -773,10 +773,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Carl Crossgrove)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "boucherie-sans",
@@ -816,13 +816,13 @@
       "web": {
         "provider": null,
         "family": "boucherie-sans",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "lauraworthingtondesign.com",
+      "buy_url": null,
       "foundry": "Laura Worthington",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "calibri",
@@ -865,10 +865,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Lucas de Groot)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "candara",
@@ -911,10 +911,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Gary Munch)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "century-gothic",
@@ -957,10 +957,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "congenial",
@@ -1000,13 +1000,13 @@
       "web": {
         "provider": null,
         "family": "congenial",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "lauraworthingtondesign.com",
+      "buy_url": null,
       "foundry": "Laura Worthington",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "convection",
@@ -1095,10 +1095,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Jeremy Tankard)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "daytona",
@@ -1141,10 +1141,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Jim Wasco)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "didact-gothic",
@@ -1184,9 +1184,9 @@
       "web": {
         "provider": "google",
         "family": "Didact Gothic",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Didact+Gothic"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Didact+Gothic",
       "buy_url": null,
       "foundry": "Daniel Johnson",
       "added_from": "pdf",
@@ -1230,9 +1230,9 @@
       "web": {
         "provider": "google",
         "family": "DM Sans",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/DM+Sans"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/DM+Sans",
       "buy_url": null,
       "foundry": "Colophon Foundry / Google",
       "added_from": "pdf",
@@ -1276,9 +1276,9 @@
       "web": {
         "provider": "google",
         "family": "Dosis",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Dosis"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Dosis",
       "buy_url": null,
       "foundry": "Impallari Type",
       "added_from": "pdf",
@@ -1325,10 +1325,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "eras-medium-itc",
@@ -1371,10 +1371,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Albert Boton, Albert Hollenstein)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "fira-sans",
@@ -1414,9 +1414,9 @@
       "web": {
         "provider": "google",
         "family": "Fira Sans",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Fira+Sans"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Fira+Sans",
       "buy_url": null,
       "foundry": "Carrois Apostrophe / Mozilla",
       "added_from": "pdf",
@@ -1465,10 +1465,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC / Morris Fuller Benton",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "futura-bk-bt",
@@ -1513,10 +1513,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream (Paul Renner)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "geometr415-blk-bt",
@@ -1562,7 +1562,7 @@
       "buy_url": "https://www.myfonts.com/collections/geometric-415-font-bitstream",
       "foundry": "Bitstream",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "gill-sans-mt",
@@ -1611,7 +1611,7 @@
       "buy_url": "https://www.myfonts.com/collections/gill-sans-font-monotype-imaging",
       "foundry": "Monotype (Eric Gill)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "gotham-rounded-medium",
@@ -1749,7 +1749,7 @@
       "buy_url": "https://www.myfonts.com/collections/grotesque-font-monotype-imaging",
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "hammersmith-one",
@@ -1841,7 +1841,7 @@
       "buy_url": "https://www.myfonts.com/collections/humanist-777-font-bitstream",
       "foundry": "Bitstream (Adrian Frutiger)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "ibm-plex-sans",
@@ -2019,9 +2019,9 @@
       "web": {
         "provider": "google",
         "family": "Lato",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Lato"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Lato",
       "buy_url": null,
       "foundry": "Łukasz Dziedzic",
       "added_from": "pdf",
@@ -2065,9 +2065,9 @@
       "web": {
         "provider": "google",
         "family": "Livvic",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Livvic"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Livvic",
       "buy_url": null,
       "foundry": "Jacques Le Bailly",
       "added_from": "pdf",
@@ -2116,10 +2116,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bigelow & Holmes",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "maiandra-gd",
@@ -2162,10 +2162,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Galápagos Design Group (Dennis Pasternak)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "merriweather-sans",
@@ -2205,9 +2205,9 @@
       "web": {
         "provider": "google",
         "family": "Merriweather Sans",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Merriweather+Sans"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Merriweather+Sans",
       "buy_url": null,
       "foundry": "Sorkin Type",
       "added_from": "pdf",
@@ -2254,10 +2254,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "montserrat",
@@ -2297,9 +2297,9 @@
       "web": {
         "provider": "google",
         "family": "Montserrat",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Montserrat"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Montserrat",
       "buy_url": null,
       "foundry": "Julieta Ulanovsky",
       "added_from": "pdf",
@@ -2348,10 +2348,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Linotype (Max Miedinger, Christian Schwartz)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "news-gothic-mt",
@@ -2396,10 +2396,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Morris Fuller Benton)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "nina",
@@ -2442,10 +2442,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft / Matthew Carter",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "noto-sans",
@@ -2485,9 +2485,9 @@
       "web": {
         "provider": "google",
         "family": "Noto Sans",
-        "url": "google.com"
+        "url": "https://https://google.com/noto/specimen/Noto+Sans"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/noto/specimen/Noto+Sans",
       "buy_url": null,
       "foundry": "Google",
       "added_from": "pdf",
@@ -2531,9 +2531,9 @@
       "web": {
         "provider": "google",
         "family": "Nunito",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Nunito"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Nunito",
       "buy_url": null,
       "foundry": "Vernon Adams, Cyreal",
       "added_from": "pdf",
@@ -2577,9 +2577,9 @@
       "web": {
         "provider": "google",
         "family": "Nunito Sans",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Nunito+Sans"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Nunito+Sans",
       "buy_url": null,
       "foundry": "Vernon Adams, Jacques Le Bailly",
       "added_from": "pdf",
@@ -2623,9 +2623,9 @@
       "web": {
         "provider": "google",
         "family": "Open Sans",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Open+Sans"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Open+Sans",
       "buy_url": null,
       "foundry": "Steve Matteson",
       "added_from": "pdf",
@@ -2767,7 +2767,7 @@
       "buy_url": "https://www.myfonts.com/collections/posterama-font-itc",
       "foundry": "Monotype (Jim Ford)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "pt-sans",
@@ -2997,7 +2997,7 @@
       "buy_url": "https://www.myfonts.com/collections/quire-sans-font-monotype-imaging",
       "foundry": "Monotype (Jim Ford)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "raleway",
@@ -3132,10 +3132,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Tobias Frere-Jones, Nina Stössinger, Fred Shallcrass)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "segoe-ui",
@@ -3182,10 +3182,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Steve Matteson)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "skeena",
@@ -3228,10 +3228,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (John Hudson, Paul Hanslow)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "source-sans-pro",
@@ -3271,9 +3271,9 @@
       "web": {
         "provider": "google",
         "family": "Source Sans 3",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Source+Sans+3"
       },
-      "download_url": "github.com",
+      "download_url": "https://github.com/adobe-fonts/source-sans",
       "buy_url": null,
       "foundry": "Adobe (Paul D. Hunt)",
       "added_from": "pdf",
@@ -3320,10 +3320,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "FontFont (Jan Maack)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "square721-bt",
@@ -3366,10 +3366,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream (Aldo Novarese)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "sulphur-point",
@@ -3409,9 +3409,9 @@
       "web": {
         "provider": "google",
         "family": "Sulphur Point",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Sulphur+Point"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Sulphur+Point",
       "buy_url": null,
       "foundry": "Dale Sattler",
       "added_from": "pdf",
@@ -3458,10 +3458,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Matthew Carter)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "tenorite",
@@ -3504,10 +3504,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Erin McLaughlin, Wei Huang)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "titillium-web",
@@ -3547,9 +3547,9 @@
       "web": {
         "provider": "google",
         "family": "Titillium Web",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Titillium+Web"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Titillium+Web",
       "buy_url": null,
       "foundry": "Accademia di Belle Arti di Urbino",
       "added_from": "pdf",
@@ -3596,10 +3596,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Linotype (Jackson Burke, Akira Kobayashi)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "trebuchet-ms",
@@ -3642,10 +3642,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Vincent Connare)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "tw-cen-mt",
@@ -3688,10 +3688,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Sol Hess)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "ubuntu",
@@ -3731,9 +3731,9 @@
       "web": {
         "provider": "google",
         "family": "Ubuntu",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Ubuntu"
       },
-      "download_url": "ubuntu.com",
+      "download_url": "https://https://ubuntu.com",
       "buy_url": null,
       "foundry": "Dalton Maag / Canonical",
       "added_from": "pdf",
@@ -3780,10 +3780,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Linotype (Adrian Frutiger)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "varela-round",
@@ -3823,9 +3823,9 @@
       "web": {
         "provider": "google",
         "family": "Varela Round",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Varela+Round"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Varela+Round",
       "buy_url": null,
       "foundry": "Joe Prince",
       "added_from": "pdf",
@@ -3874,10 +3874,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Matthew Carter)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "work-sans",
@@ -3917,9 +3917,9 @@
       "web": {
         "provider": "google",
         "family": "Work Sans",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Work+Sans"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Work+Sans",
       "buy_url": null,
       "foundry": "Wei Huang",
       "added_from": "pdf",
@@ -3990,10 +3990,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Delve Fonts (Delve Withrington)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "aleo",
@@ -4085,7 +4085,7 @@
       "buy_url": "https://www.myfonts.com/collections/amasis-font-monotype-imaging",
       "foundry": "Monotype (Ron Carpenter)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "aptos-serif",
@@ -4223,7 +4223,7 @@
       "buy_url": "https://www.myfonts.com/collections/baskerville-old-face-font-monotype-imaging",
       "foundry": "URW Type Foundry",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "bell-mt",
@@ -4269,7 +4269,7 @@
       "buy_url": "https://www.myfonts.com/collections/bell-font-monotype-imaging",
       "foundry": "Monotype (Richard Austin)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "bembo",
@@ -4315,7 +4315,7 @@
       "buy_url": "https://www.myfonts.com/collections/bembo-font-monotype-imaging",
       "foundry": "Monotype (Francesco Griffo, Stanley Morison)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "bodoni-mt",
@@ -4364,7 +4364,7 @@
       "buy_url": "https://www.myfonts.com/collections/bodoni-font-monotype-imaging",
       "foundry": "Monotype (Giambattista Bodoni)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "bookman-old-style",
@@ -4410,7 +4410,7 @@
       "buy_url": "https://www.myfonts.com/collections/bookman-old-style-font-monotype-imaging",
       "foundry": "Monotype (Alexander Phemister)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "californian-fb",
@@ -4456,7 +4456,7 @@
       "buy_url": "https://store.typenetwork.com/foundry/monotype/fonts/californian-fb",
       "foundry": "Font Bureau (Frederic Goudy, David Berlow)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "calisto-mt",
@@ -4499,10 +4499,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Ron Carpenter)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "cambria",
@@ -4545,10 +4545,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Jelle Bosma)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "castellar",
@@ -4591,10 +4591,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (John Peters)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "centaur",
@@ -4637,10 +4637,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Bruce Rogers)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "century",
@@ -4683,10 +4683,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Linn Boyd Benton)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "century-schoolbook",
@@ -4731,10 +4731,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Morris Fuller Benton)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "century725-cn-bt",
@@ -4777,10 +4777,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "century751-bt",
@@ -4823,10 +4823,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "chamberi-super-display",
@@ -4866,13 +4866,13 @@
       "web": {
         "provider": null,
         "family": "chamberi-super-display",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "extratype.com",
+      "buy_url": null,
       "foundry": "Extra Type (Iñigo Jerez)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "clarendon-bt",
@@ -4915,10 +4915,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream (Robert Besley, Hermann Eidenbenz)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "constantia",
@@ -4961,10 +4961,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (John Hudson)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "copperplate-gothic-light",
@@ -5007,10 +5007,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Frederic Goudy)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "cormorant-infant",
@@ -5050,9 +5050,9 @@
       "web": {
         "provider": "google",
         "family": "Cormorant Infant",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Cormorant+Infant"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Cormorant+Infant",
       "buy_url": null,
       "foundry": "Christian Thalmann (Catharsis Fonts)",
       "added_from": "pdf",
@@ -5099,10 +5099,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Giovanni Mardersteig)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "devinne-txt-bt",
@@ -5145,10 +5145,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream (Gustav Schroeder, Nicholas Werner)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "dm-serif-text",
@@ -5188,9 +5188,9 @@
       "web": {
         "provider": "google",
         "family": "DM Serif Text",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/DM+Serif+Text"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/DM+Serif+Text",
       "buy_url": null,
       "foundry": "Colophon Foundry / Google",
       "added_from": "pdf",
@@ -5234,9 +5234,9 @@
       "web": {
         "provider": "google",
         "family": "EB Garamond",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/EB+Garamond"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/EB+Garamond",
       "buy_url": null,
       "foundry": "Georg Duffner, Octavio Pardo",
       "added_from": "pdf",
@@ -5283,10 +5283,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Robert Wiebking)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "felix-titling",
@@ -5329,10 +5329,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "footlight-mt-light",
@@ -5375,10 +5375,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Ong Chong Wah)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "gabriela",
@@ -5418,9 +5418,9 @@
       "web": {
         "provider": "google",
         "family": "Gabriela",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Gabriela"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Gabriela",
       "buy_url": null,
       "foundry": "Eduardo Tunni",
       "added_from": "pdf",
@@ -5467,10 +5467,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Claude Garamond)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "georgia",
@@ -5513,10 +5513,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Matthew Carter)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "geoslab703-md-bt",
@@ -5559,10 +5559,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream (Hermann Eidenbenz)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "goudy-old-style",
@@ -5605,10 +5605,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Frederic Goudy)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "goudy-type",
@@ -5654,7 +5654,7 @@
       "buy_url": "https://www.myfonts.com/collections/goudy-font-monotype-imaging",
       "foundry": "Linotype / Monotype (Frederic Goudy)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "high-tower-text",
@@ -5700,7 +5700,7 @@
       "buy_url": "https://store.typenetwork.com/foundry/monotype/fonts/high-tower-text",
       "foundry": "Font Bureau (Tobias Frere-Jones)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "ibm-plex-serif",
@@ -5930,7 +5930,7 @@
       "buy_url": "https://www.myfonts.com/collections/lucida-bright-font-bigelow-holmes",
       "foundry": "Bigelow & Holmes",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "lucida-fax",
@@ -5976,7 +5976,7 @@
       "buy_url": "https://www.myfonts.com/collections/lucida-fax-font-bigelow-holmes",
       "foundry": "Bigelow & Holmes",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "merriweather",
@@ -6068,7 +6068,7 @@
       "buy_url": "https://www.myfonts.com/collections/modern-no-20-font-monotype-imaging",
       "foundry": "Bitstream (Edward Benguiat)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "news701-bt",
@@ -6111,10 +6111,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream (Stanley Morison)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "news706-bt",
@@ -6157,10 +6157,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream (Chauncey H. Griffith)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "noto-serif",
@@ -6200,9 +6200,9 @@
       "web": {
         "provider": "google",
         "family": "Noto Serif",
-        "url": "google.com"
+        "url": "https://https://google.com/noto/specimen/Noto+Serif"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/noto/specimen/Noto+Serif",
       "buy_url": null,
       "foundry": "Google",
       "added_from": "pdf",
@@ -6246,9 +6246,9 @@
       "web": {
         "provider": "google",
         "family": "Oranienbaum",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Oranienbaum"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Oranienbaum",
       "buy_url": null,
       "foundry": "Jovanny Lemonad, Oleg Pospelov",
       "added_from": "pdf",
@@ -6297,10 +6297,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Linotype (Hermann Zapf)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "perpetua",
@@ -6343,10 +6343,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Eric Gill)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "playfair-display",
@@ -6386,9 +6386,9 @@
       "web": {
         "provider": "google",
         "family": "Playfair Display",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Playfair+Display"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Playfair+Display",
       "buy_url": null,
       "foundry": "Claus Eggers Sørensen",
       "added_from": "pdf",
@@ -6435,10 +6435,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "pt-serif",
@@ -6478,9 +6478,9 @@
       "web": {
         "provider": "google",
         "family": "PT Serif",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/PT+Serif"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/PT+Serif",
       "buy_url": null,
       "foundry": "ParaType",
       "added_from": "pdf",
@@ -6524,9 +6524,9 @@
       "web": {
         "provider": "google",
         "family": "Quattrocento",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Quattrocento"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Quattrocento",
       "buy_url": null,
       "foundry": "Impallari Type",
       "added_from": "pdf",
@@ -6570,9 +6570,9 @@
       "web": {
         "provider": "google",
         "family": "Roboto Serif",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Roboto+Serif"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Roboto+Serif",
       "buy_url": null,
       "foundry": "Commercial Type / Google",
       "added_from": "pdf",
@@ -6616,9 +6616,9 @@
       "web": {
         "provider": "google",
         "family": "Roboto Slab",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Roboto+Slab"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Roboto+Slab",
       "buy_url": null,
       "foundry": "Christian Robertson",
       "added_from": "pdf",
@@ -6665,10 +6665,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Frank Hinman Pierpont)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "sabon-next-lt",
@@ -6711,10 +6711,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Linotype (Jan Tschichold, Jean François Porchez)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "sagona",
@@ -6754,13 +6754,13 @@
       "web": {
         "provider": null,
         "family": "sagona",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Latinotype (Rene Bieder)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "schadow-bt",
@@ -6803,10 +6803,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream (Georg Trump)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "segoe-serif-text",
@@ -6849,10 +6849,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "sitka-text",
@@ -6895,10 +6895,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Matthew Carter)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "source-serif-pro",
@@ -6938,9 +6938,9 @@
       "web": {
         "provider": "google",
         "family": "Source Serif 4",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Source+Serif+4"
       },
-      "download_url": "github.com",
+      "download_url": "https://github.com/adobe-fonts/source-serif",
       "buy_url": null,
       "foundry": "Adobe (Frank Grießhammer)",
       "added_from": "pdf",
@@ -6987,10 +6987,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Stanley Morison, Victor Lardent)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "tisa-offc-serif-pro",
@@ -7033,10 +7033,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "FontFont (Mitja Miklavčič)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "walbaum-text",
@@ -7079,10 +7079,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Justus Erich Walbaum, Charles Nix)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "zilla-slab",
@@ -7122,9 +7122,9 @@
       "web": {
         "provider": "google",
         "family": "Zilla Slab",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Zilla+Slab"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Zilla+Slab",
       "buy_url": null,
       "foundry": "Typotheque / Mozilla",
       "added_from": "pdf",
@@ -7168,13 +7168,13 @@
       "web": {
         "provider": null,
         "family": "mr-gabe",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Sudtipos (Ale Paul)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "abril-fatface",
@@ -7312,7 +7312,7 @@
       "buy_url": "https://www.myfonts.com/collections/arial-black-font-monotype-imaging",
       "foundry": "Monotype (Robin Nicholas, Patricia Saunders)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "bangers",
@@ -7450,7 +7450,7 @@
       "buy_url": "https://www.myfonts.com/collections/bernard-condensed-font-monotype-imaging",
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "bodoni-mt-poster-compressed",
@@ -7496,7 +7496,7 @@
       "buy_url": "https://www.myfonts.com/collections/bodoni-font-monotype-imaging",
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "boucherie-block",
@@ -7542,7 +7542,7 @@
       "buy_url": "https://lauraworthington.com/products/boucherie-block",
       "foundry": "Laura Worthington",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "britannic-bold",
@@ -7588,7 +7588,7 @@
       "buy_url": "https://www.myfonts.com/collections/britannic-font-monotype-imaging",
       "foundry": "URW / Stephenson Blake",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "broadway",
@@ -7634,7 +7634,7 @@
       "buy_url": "https://www.myfonts.com/collections/broadway-font-itc",
       "foundry": "Monotype (Morris Fuller Benton)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "concert-one",
@@ -7674,9 +7674,9 @@
       "web": {
         "provider": "google",
         "family": "Concert One",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Concert+One"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Concert+One",
       "buy_url": null,
       "foundry": "Johan Kallas, Mihkel Virkus",
       "added_from": "pdf",
@@ -7723,10 +7723,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "URW (Oswald Bruce Cooper)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "elephant",
@@ -7769,10 +7769,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Carter & Cone (Matthew Carter)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "fjalla-one",
@@ -7812,9 +7812,9 @@
       "web": {
         "provider": "google",
         "family": "Fjalla One",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Fjalla+One"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Fjalla+One",
       "buy_url": null,
       "foundry": "Sorkin Type",
       "added_from": "pdf",
@@ -7858,9 +7858,9 @@
       "web": {
         "provider": "google",
         "family": "Fredoka",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Fredoka"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Fredoka",
       "buy_url": null,
       "foundry": "Milena Brandao",
       "added_from": "pdf",
@@ -7907,10 +7907,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream (Paul Renner)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "gill-sans-ultra-bold",
@@ -7956,10 +7956,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Eric Gill)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "gloucester-mt-extra-condensed",
@@ -8002,10 +8002,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "goudy-stout",
@@ -8048,10 +8048,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Frederic Goudy)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "graduate",
@@ -8091,9 +8091,9 @@
       "web": {
         "provider": "google",
         "family": "Graduate",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Graduate"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Graduate",
       "buy_url": null,
       "foundry": "Eduardo Tunni",
       "added_from": "pdf",
@@ -8140,10 +8140,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Walter Haettenschweiler)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "impact",
@@ -8186,10 +8186,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Geoffrey Lee)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "niagara-solid",
@@ -8232,10 +8232,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "typenetwork.com",
+      "buy_url": null,
       "foundry": "Font Bureau (Tobias Frere-Jones)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "onyx",
@@ -8278,10 +8278,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Gerry Powell)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "oswald",
@@ -8321,9 +8321,9 @@
       "web": {
         "provider": "google",
         "family": "Oswald",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Oswald"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Oswald",
       "buy_url": null,
       "foundry": "Vernon Adams, Kalapi Gajjar, Cyreal",
       "added_from": "pdf",
@@ -8372,10 +8372,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "san-andreas",
@@ -8464,10 +8464,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "typenetwork.com",
+      "buy_url": null,
       "foundry": "Font Bureau (Jim Parkinson)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "staatliches",
@@ -8507,9 +8507,9 @@
       "web": {
         "provider": "google",
         "family": "Staatliches",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Staatliches"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Staatliches",
       "buy_url": null,
       "foundry": "Erica Jung, Ricardo Pinheiro",
       "added_from": "pdf",
@@ -8556,10 +8556,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Gerry Powell)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "wide-latin",
@@ -8602,10 +8602,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "wandohope",
@@ -8881,7 +8881,7 @@
       "buy_url": "https://www.myfonts.com/collections/kristen-font-itc",
       "foundry": "ITC (George Ryan)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "cavolini",
@@ -8973,7 +8973,7 @@
       "buy_url": "https://nickylaatz.com/products/dreaming-outloud",
       "foundry": "Nicky Laatz",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "buxton-sketch",
@@ -9065,7 +9065,7 @@
       "buy_url": "https://www.myfonts.com/collections/bradley-hand-font-itc",
       "foundry": "ITC (Richard Bradley)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "caveat",
@@ -9105,9 +9105,9 @@
       "web": {
         "provider": "google",
         "family": "Caveat",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Caveat"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Caveat",
       "buy_url": null,
       "foundry": "Impallari Type",
       "added_from": "pdf",
@@ -9151,9 +9151,9 @@
       "web": {
         "provider": "google",
         "family": "Shadows Into Light Two",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Shadows+Into+Light+Two"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Shadows+Into+Light+Two",
       "buy_url": null,
       "foundry": "Kimberly Geswein",
       "added_from": "pdf",
@@ -9200,10 +9200,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (John Viner)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "tempus-sans-itc",
@@ -9246,10 +9246,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Phill Grimshaw)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "permanent-marker",
@@ -9289,9 +9289,9 @@
       "web": {
         "provider": "google",
         "family": "Permanent Marker",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Permanent+Marker"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Permanent+Marker",
       "buy_url": null,
       "foundry": "Font Diner",
       "added_from": "pdf",
@@ -9335,13 +9335,13 @@
       "web": {
         "provider": null,
         "family": "modern-love",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "hustlesupply.co",
+      "buy_url": null,
       "foundry": "Hustle Supply Co. (Jeremy Vessey)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "simple-games",
@@ -9430,10 +9430,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (Brian Allen, Carl Crossgrove)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "lucida-handwriting",
@@ -9476,10 +9476,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bigelow & Holmes",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "dreaming-outloud-script-pro",
@@ -9519,13 +9519,13 @@
       "web": {
         "provider": null,
         "family": "dreaming-outloud-script-pro",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "nickylaatz.com",
+      "buy_url": null,
       "foundry": "Nicky Laatz",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "freestyle-script",
@@ -9568,10 +9568,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Martin Wait)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "pristina",
@@ -9614,10 +9614,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Phill Grimshaw)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "mistral",
@@ -9660,10 +9660,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Roger Excoffon)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "rage-italic",
@@ -9706,10 +9706,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Ron Zwingelberg)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "lucida-calligraphy",
@@ -9752,10 +9752,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bigelow & Holmes",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "monotype-corsiva",
@@ -9798,10 +9798,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Patricia Saunders)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "informal-roman",
@@ -9844,10 +9844,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "gabriola",
@@ -9890,10 +9890,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft (John Hudson)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "brush-script-mt",
@@ -9936,10 +9936,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Robert E. Smith)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "kaufmann-bt",
@@ -9982,10 +9982,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream (Max R. Kaufmann)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "freehand521-bt",
@@ -10028,10 +10028,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "forte",
@@ -10074,10 +10074,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Carl Reissberger)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "al-fresco",
@@ -10117,13 +10117,13 @@
       "web": {
         "provider": null,
         "family": "al-fresco",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "lauraworthingtondesign.com",
+      "buy_url": null,
       "foundry": "Laura Worthington",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "mystical-woods-smooth-script",
@@ -10163,13 +10163,13 @@
       "web": {
         "provider": null,
         "family": "mystical-woods-smooth-script",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "hustlesupply.co",
+      "buy_url": null,
       "foundry": "Hustle Supply Co. (Jeremy Vessey)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "mystical-woods-rough-script",
@@ -10209,13 +10209,13 @@
       "web": {
         "provider": null,
         "family": "mystical-woods-rough-script",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "hustlesupply.co",
+      "buy_url": null,
       "foundry": "Hustle Supply Co. (Jeremy Vessey)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "yesteryear",
@@ -10255,9 +10255,9 @@
       "web": {
         "provider": "google",
         "family": "Yesteryear",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Yesteryear"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Yesteryear",
       "buy_url": null,
       "foundry": "Astigmatic",
       "added_from": "pdf",
@@ -10301,9 +10301,9 @@
       "web": {
         "provider": "google",
         "family": "Pacifico",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Pacifico"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Pacifico",
       "buy_url": null,
       "foundry": "Vernon Adams, Jacques Le Bailly",
       "added_from": "pdf",
@@ -10347,9 +10347,9 @@
       "web": {
         "provider": "google",
         "family": "Lobster",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Lobster"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Lobster",
       "buy_url": null,
       "foundry": "Impallari Type",
       "added_from": "pdf",
@@ -10445,7 +10445,7 @@
       "buy_url": "https://www.myfonts.com/collections/baguet-script-font-sudtipos",
       "foundry": "Letterhend Studio",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "fave-script-bold-pro",
@@ -10491,7 +10491,7 @@
       "buy_url": "https://www.myfonts.com/collections/fave-script-font-sudtipos",
       "foundry": "Sudtipos (Ale Paul)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "script-mt-bold",
@@ -10537,7 +10537,7 @@
       "buy_url": "https://www.myfonts.com/collections/script-font-monotype-imaging",
       "foundry": "Monotype (Fritz Stelzer)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "harlow-solid-italic",
@@ -10583,7 +10583,7 @@
       "buy_url": "https://www.myfonts.com/collections/harlow-font-monotype-imaging",
       "foundry": "ITC (Colin Brignall)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "magneto",
@@ -10629,7 +10629,7 @@
       "buy_url": "https://store.typenetwork.com/foundry/monotype/fonts/magneto",
       "foundry": "Font Bureau (Leslie Cabarga)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "acratica",
@@ -10675,7 +10675,7 @@
       "buy_url": "https://www.myfonts.com/collections/acratica-font-sudtipos",
       "foundry": "Sudtipos (Ale Paul)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "sacramento",
@@ -10807,13 +10807,13 @@
       "web": {
         "provider": null,
         "family": "fairwater-script",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "lauraworthingtondesign.com",
+      "buy_url": null,
       "foundry": "Laura Worthington",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "cochocib-script-latin-pro",
@@ -10853,13 +10853,13 @@
       "web": {
         "provider": null,
         "family": "cochocib-script-latin-pro",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Sudtipos (Ale Paul)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "rochester",
@@ -10899,9 +10899,9 @@
       "web": {
         "provider": "google",
         "family": "Rochester",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Rochester"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Rochester",
       "buy_url": null,
       "foundry": "Sideshow",
       "added_from": "pdf",
@@ -10945,9 +10945,9 @@
       "web": {
         "provider": "google",
         "family": "Italianno",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Italianno"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Italianno",
       "buy_url": null,
       "foundry": "TypeSETit (Rob Leuschke)",
       "added_from": "pdf",
@@ -10994,10 +10994,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "embassy-bt",
@@ -11040,10 +11040,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "french-script-mt",
@@ -11086,10 +11086,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "edwardian-script-itc",
@@ -11132,10 +11132,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Edward Benguiat)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "palace-script-mt",
@@ -11178,10 +11178,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "vladimir-script",
@@ -11224,10 +11224,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Vladimir Yefimov)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "kunstler-script",
@@ -11270,10 +11270,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Linotype (Hans Bohn)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "vivaldi",
@@ -11316,10 +11316,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "URW (Friedrich Peter)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "rastanty-cortez",
@@ -11359,13 +11359,13 @@
       "web": {
         "provider": null,
         "family": "rastanty-cortez",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Letterhend Studio",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "meddon",
@@ -11405,9 +11405,9 @@
       "web": {
         "provider": "google",
         "family": "Meddon",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Meddon"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Meddon",
       "buy_url": null,
       "foundry": "Vernon Adams",
       "added_from": "pdf",
@@ -11454,10 +11454,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Jill Bell)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "matura-mt-script-capitals",
@@ -11500,10 +11500,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Imre Reiner)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "blackadder-itc",
@@ -11546,10 +11546,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Phill Grimshaw)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "comic-sans-ms",
@@ -11641,7 +11641,7 @@
       "buy_url": "https://lauraworthington.com/products/boucherie-cursive",
       "foundry": "Laura Worthington",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "snap-itc",
@@ -11687,7 +11687,7 @@
       "buy_url": "https://www.myfonts.com/collections/snap-font-itc",
       "foundry": "ITC (Mark Simonson, Jim Parkinson)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "jokerman",
@@ -11733,7 +11733,7 @@
       "buy_url": "https://www.myfonts.com/collections/jokerman-font-itc",
       "foundry": "ITC (Andrew K. Smith)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "curlz-mt",
@@ -11779,7 +11779,7 @@
       "buy_url": "https://www.myfonts.com/collections/curlz-font-monotype-imaging",
       "foundry": "Monotype (Carl Crossgrove, Steve Matteson)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "bauhaus-93",
@@ -11825,7 +11825,7 @@
       "buy_url": "https://www.myfonts.com/collections/bauhaus-font-itc",
       "foundry": "URW (Ed Benguiat, Victor Caruso)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "poiret-one",
@@ -11963,7 +11963,7 @@
       "buy_url": "https://www.myfonts.com/collections/peignot-font-linotype",
       "foundry": "Linotype (A. M. Cassandre)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "monoton",
@@ -12049,9 +12049,9 @@
       "web": {
         "provider": "google",
         "family": "Bungee Inline",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Bungee+Inline"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Bungee+Inline",
       "buy_url": null,
       "foundry": "David Jonathan Ross",
       "added_from": "pdf",
@@ -12098,10 +12098,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "URW / Sam Wang",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "colonna-mt",
@@ -12144,10 +12144,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "playbill",
@@ -12190,10 +12190,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (Robert Harling)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "boucherie-flared",
@@ -12233,13 +12233,13 @@
       "web": {
         "provider": null,
         "family": "boucherie-flared",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "lauraworthingtondesign.com",
+      "buy_url": null,
       "foundry": "Laura Worthington",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "modern-love-grunge",
@@ -12279,13 +12279,13 @@
       "web": {
         "provider": null,
         "family": "modern-love-grunge",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "hustlesupply.co",
+      "buy_url": null,
       "foundry": "Hustle Supply Co. (Jeremy Vessey)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "rosewood-std-regular",
@@ -12325,13 +12325,13 @@
       "web": {
         "provider": null,
         "family": "rosewood",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "adobe.com",
+      "buy_url": null,
       "foundry": "Adobe (Carl Crossgrove, Carol Twombly, Kim Buker Chansler)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "algerian",
@@ -12374,10 +12374,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "URW / Stephenson Blake",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "old-english-text-mt",
@@ -12420,10 +12420,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "blackletter686-bt",
@@ -12466,10 +12466,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bitstream",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "papyrus",
@@ -12512,10 +12512,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Chris Costello)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "cinzel-decorative",
@@ -12555,9 +12555,9 @@
       "web": {
         "provider": "google",
         "family": "Cinzel Decorative",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Cinzel+Decorative"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Cinzel+Decorative",
       "buy_url": null,
       "foundry": "Natanael Gama",
       "added_from": "pdf",
@@ -12601,9 +12601,9 @@
       "web": {
         "provider": "google",
         "family": "IM Fell English SC",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/IM+Fell+English+SC"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/IM+Fell+English+SC",
       "buy_url": null,
       "foundry": "Igino Marini",
       "added_from": "pdf",
@@ -12647,9 +12647,9 @@
       "web": {
         "provider": "google",
         "family": "Uncial Antiqua",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Uncial+Antiqua"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Uncial+Antiqua",
       "buy_url": null,
       "foundry": "Astigmatic",
       "added_from": "pdf",
@@ -12696,10 +12696,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "typenetwork.com",
+      "buy_url": null,
       "foundry": "Font Bureau (Ken O'Brien)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "chiller",
@@ -12742,10 +12742,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "ITC (Andrew K. Smith)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "cascadia-code",
@@ -12885,7 +12885,7 @@
       "buy_url": "https://www.myfonts.com/collections/courier-new-font-monotype-imaging",
       "foundry": "Monotype (Howard Kettler)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "courier10-bt",
@@ -12931,7 +12931,7 @@
       "buy_url": "https://www.myfonts.com/collections/courier-10-pitch-font-bitstream",
       "foundry": "Bitstream (Howard Kettler)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "dejavu-sans-mono",
@@ -12971,9 +12971,9 @@
       "web": {
         "provider": null,
         "family": "DejaVu Sans Mono",
-        "url": "https://dejavu-fonts.github.io/"
+        "url": "https://github.com/dejavu-fonts/dejavu-fonts"
       },
-      "download_url": "https://dejavu-fonts.github.io/",
+      "download_url": "https://github.com/dejavu-fonts/dejavu-fonts",
       "buy_url": null,
       "foundry": "DejaVu Fonts Project",
       "added_from": "pdf",
@@ -13203,13 +13203,13 @@
       "web": {
         "provider": null,
         "family": "letter-gothic-std",
-        "url": "adobe.com"
+        "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Adobe / IBM (Roger Roberson)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "lucida-console",
@@ -13254,10 +13254,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Bigelow & Holmes",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "miriam-fixed",
@@ -13300,10 +13300,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "ocr-a-extended",
@@ -13348,10 +13348,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Monotype (American Type Founders)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "ocrb",
@@ -13394,10 +13394,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "myfonts.com",
+      "buy_url": null,
       "foundry": "Linotype (Adrian Frutiger)",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "roboto-mono",
@@ -13437,9 +13437,9 @@
       "web": {
         "provider": "google",
         "family": "Roboto Mono",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Roboto+Mono"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Roboto+Mono",
       "buy_url": null,
       "foundry": "Christian Robertson",
       "added_from": "pdf",
@@ -13483,9 +13483,9 @@
       "web": {
         "provider": "google",
         "family": "Source Code Pro",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Source+Code+Pro"
       },
-      "download_url": "github.com",
+      "download_url": "https://github.com/adobe-fonts/source-code-pro",
       "buy_url": null,
       "foundry": "Adobe (Paul D. Hunt)",
       "added_from": "pdf",

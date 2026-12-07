@@ -407,7 +407,7 @@
       "buy_url": "https://fontiran.com/product/iransans/",
       "foundry": "Moslem Ebrahimi (FontIran)",
       "added_from": "pdf",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "b-traffic",
@@ -498,7 +498,7 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "commercialtype.com",
+      "buy_url": "https://commercialtype.com/catalog/graphik_arabic",
       "foundry": "Commercial Type",
       "added_from": "pdf",
       "needs_review": false
@@ -541,9 +541,9 @@
       "web": {
         "provider": "jsdelivr",
         "family": "Sahel",
-        "url": "github.com"
+        "url": "https://github.com/rastikerdar/sahel-font"
       },
-      "download_url": "github.com",
+      "download_url": "https://github.com/rastikerdar/sahel-font",
       "buy_url": null,
       "foundry": "Saber Rastikerdar",
       "added_from": "pdf",
@@ -590,7 +590,7 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "fontiran.com",
+      "buy_url": "https://fontiran.com/fonts/dana",
       "foundry": "Moslem Ebrahimi (FontIran)",
       "added_from": "pdf",
       "needs_review": false
@@ -1816,10 +1816,10 @@
       "web": {
         "provider": null,
         "family": "adobe-arabic",
-        "url": "adobe.com"
+        "url": "https://https://adobe.com/fonts/adobe-arabic"
       },
       "download_url": null,
-      "buy_url": "adobe.com",
+      "buy_url": "https://https://adobe.com/fonts/adobe-arabic",
       "foundry": "Adobe (Tim Holloway)",
       "added_from": "pdf",
       "needs_review": false
@@ -3523,10 +3523,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft / Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "shekasteh-beta",
@@ -3801,10 +3801,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "decotype.com",
+      "buy_url": null,
       "foundry": "DecoType",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "a-thuluth",
@@ -4028,9 +4028,9 @@
       "web": {
         "provider": "google",
         "family": "Aref Ruqaa",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Aref+Ruqaa"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Aref+Ruqaa",
       "buy_url": null,
       "foundry": "Khaled Hosny / Abdullah Aref",
       "added_from": "pdf",
@@ -4261,10 +4261,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft / Tim Holloway",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "reem-kufi",
@@ -5227,10 +5227,10 @@
         "url": null
       },
       "download_url": null,
-      "buy_url": "microsoft.com",
+      "buy_url": null,
       "foundry": "Microsoft / Monotype",
       "added_from": "pdf",
-      "needs_review": false
+      "needs_review": true
     },
     {
       "id": "b-esfehan",
@@ -6794,7 +6794,7 @@
       "buy_url": "https://fontiran.com/product/yekan-bakh/",
       "foundry": "Reza Bakhtiari (FontIran)",
       "added_from": "research",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "kalameh",
@@ -6828,7 +6828,7 @@
       "buy_url": "https://fontiran.com/product/kalameh/",
       "foundry": "Majid Karimi (FontIran)",
       "added_from": "research",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "pelak",
@@ -6862,7 +6862,7 @@
       "buy_url": "https://fontiran.com/product/pelak/",
       "foundry": "Reza Bakhtiari (FontIran)",
       "added_from": "research",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "rokh",
@@ -6896,7 +6896,7 @@
       "buy_url": "https://fontiran.com/product/rokh/",
       "foundry": "Majid Karimi (FontIran)",
       "added_from": "research",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "peyda",
@@ -6930,7 +6930,7 @@
       "buy_url": "https://fontiran.com/product/peyda/",
       "foundry": "Nasir Udin (FontIran)",
       "added_from": "research",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "aria",
@@ -6964,7 +6964,7 @@
       "buy_url": "https://fontiran.com/product/aria/",
       "foundry": "Hamed Ghasemi (FontIran)",
       "added_from": "research",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "tajrid",
@@ -6998,7 +6998,7 @@
       "buy_url": "https://fontiran.com/product/tajrid/",
       "foundry": "FontIran",
       "added_from": "research",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "noura",
@@ -7032,7 +7032,7 @@
       "buy_url": "https://fontiran.com/product/noura/",
       "foundry": "FontIran",
       "added_from": "research",
-      "needs_review": true
+      "needs_review": false
     },
     {
       "id": "vazirmatn",
@@ -7206,9 +7206,9 @@
       "web": {
         "provider": "jsdelivr",
         "family": "Behdad",
-        "url": "github.com"
+        "url": "https://github.com/font-store/BehdadFont"
       },
-      "download_url": "github.com",
+      "download_url": "https://github.com/font-store/BehdadFont",
       "buy_url": null,
       "foundry": "Saleh Souzanchi",
       "added_from": "research",
@@ -7240,9 +7240,9 @@
       "web": {
         "provider": "jsdelivr",
         "family": "Mikhak",
-        "url": "github.com"
+        "url": "https://github.com/aminabedi68/Mikhak"
       },
-      "download_url": "github.com",
+      "download_url": "https://github.com/aminabedi68/Mikhak",
       "buy_url": null,
       "foundry": "Amin Abedi",
       "added_from": "research",
@@ -7274,9 +7274,9 @@
       "web": {
         "provider": "google",
         "family": "Noto Naskh Arabic",
-        "url": "google.com"
+        "url": "https://https://google.com/noto/specimen/Noto+Naskh+Arabic"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/noto/specimen/Noto+Naskh+Arabic",
       "buy_url": null,
       "foundry": "Google",
       "added_from": "research",
@@ -7308,9 +7308,9 @@
       "web": {
         "provider": "google",
         "family": "Noto Sans Arabic",
-        "url": "google.com"
+        "url": "https://https://google.com/noto/specimen/Noto+Sans+Arabic"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/noto/specimen/Noto+Sans+Arabic",
       "buy_url": null,
       "foundry": "Google",
       "added_from": "research",
@@ -7342,9 +7342,9 @@
       "web": {
         "provider": "google",
         "family": "IBM Plex Sans Arabic",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/IBM+Plex+Sans+Arabic"
       },
-      "download_url": "github.com",
+      "download_url": "https://github.com/IBM/plex",
       "buy_url": null,
       "foundry": "IBM",
       "added_from": "research",
@@ -7376,9 +7376,9 @@
       "web": {
         "provider": "google",
         "family": "Cairo",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Cairo"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Cairo",
       "buy_url": null,
       "foundry": "Mohamed Gaber",
       "added_from": "research",
@@ -7422,9 +7422,9 @@
       "web": {
         "provider": "google",
         "family": "Amiri",
-        "url": "google.com"
+        "url": "https://https://google.com/specimen/Amiri"
       },
-      "download_url": "google.com",
+      "download_url": "https://https://google.com/specimen/Amiri",
       "buy_url": null,
       "foundry": "Khaled Hosny",
       "added_from": "research",
