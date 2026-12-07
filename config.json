@@ -1,0 +1,58 @@
+{
+  "app_id": "irregular_verbs_en",
+  "app": {
+    "title": "افعال بی‌قاعده انگلیسی",
+    "subtitle": "فلش‌کارت و جعبه لایتنر هوشمند",
+    "brand_name": " @chilaboard چیلابرد",
+    "brand_url": "https://t.me/chilaboard"
+  },
+  "links": [
+    {
+      "id": "otherapps",
+      "title": "بانک همه فلش‌اپ‌ها",
+      "icon": "🧩",
+      "url": "https://github.com/..."
+    },
+    {
+      "id": "github",
+      "title": "مخزن گیت‌هاب پروژه",
+      "icon": "🛠️",
+      "url": "https://github.com/chilaboard/FlashCard-English-Irregular-Verbs"
+    },
+    {
+      "id": "video",
+      "title": "ویدئوی راهنمای آموزشی",
+      "icon": "🎬",
+      "url": "https://aparat.com/..."
+    },
+    {
+      "id": "pdf",
+      "title": "دانلود نسخه چاپی PDF",
+      "icon": "🖨️",
+      "url": "https://github.com/chilaboard/FlashCard-English-Irregular-Verbs/tree/main/print"
+    },
+    {
+      "id": "support",
+      "title": "پشتیبانی و ارتباط با ما",
+      "icon": "💬",
+      "url": "https://t.me/Javad_Boorghani"
+    }
+  ],
+  "quiz_settings": {
+    "easy": {
+      "question_count": 10,
+      "time_seconds": 120,
+      "label": "آسان"
+    },
+    "medium": {
+      "question_count": 15,
+      "time_seconds": 180,
+      "label": "متوسط"
+    },
+    "hard": {
+      "question_count": 20,
+      "time_seconds": 240,
+      "label": "سخت"
+    }
+  }
+}
