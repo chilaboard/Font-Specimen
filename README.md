@@ -3,7 +3,7 @@
 
 یک وب‌اپلیکیشن خودکفا و بدون نیاز به سرور شامل بیش از **۴۵۰ فونت فارسی و انگلیسی** با دسته‌بندی تخصصی، آزمایشگاه تایپوگرافی، نمایه‌های برداری (SVG) و سیستم گلچین است.
 
-🌐 **نسخه آنلاین:** [https://github.io](https://github.io)
+🌐 **نسخه آنلاین:** [https://chilaboard.github.io/Font-Specimen/](https://chilaboard.github.io/Font-Specimen/)
 
 ---
 
