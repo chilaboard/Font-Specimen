@@ -44,6 +44,7 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
 .modal-box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;width:100%;max-width:360px;box-shadow:var(--shadow)}
 .modal-list{display:grid;gap:8px;margin:12px 0;max-height:240px;overflow:auto}
 .modal-item{display:flex;align-items:center;gap:9px;padding:8px 10px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;cursor:pointer}
+.uf-field{display:grid;gap:5px;margin-top:10px}.uf-field label{font-size:13px;font-weight:650}.uf-err{color:var(--red);font-size:12px;min-height:1.2em}.uf-hint{font-size:12px;color:var(--muted)}.uf-del-box{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;margin-top:8px;background:#ee65721a;border:1px solid var(--red);border-radius:10px;font-size:12px}
 #specimen .sample{font-size:var(--ts1,22px)}
 #specimen .sample svg{max-height:calc(var(--ts1,22px) * 2.45) !important}
 #appFrame.mobile-view{max-width:415px;margin:18px auto;border:2px solid var(--line);border-radius:28px;background:var(--bg);box-shadow:0 24px 60px #0006;overflow:hidden}
@@ -74,7 +75,7 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
   <div class="view-switch lang-switch"><button class="btn" data-lang="fa">فارسی</button><button class="btn" data-lang="en">English</button></div>
   <input class="field search" id="q" type="search" placeholder="جستجوی نام فونت…" autocomplete="off">
   <select class="field" id="licSel"><option value="all">همهٔ مجوزها</option><option value="free">آزاد</option><option value="commercial">تجاری</option></select>
-  <label class="tools2 muted small">اندازه <input type="range" id="sizeR1" min="18" max="48" value="22"> <span id="sizeV1">22</span></label><button class="btn" id="favBtn">⭐ گلچین من</button>
+  <label class="tools2 muted small">اندازه <input type="range" id="sizeR1" min="18" max="48" value="22"> <span id="sizeV1">22</span></label><button class="btn" id="favBtn">⭐ گلچین من</button><button class="btn" id="addFontBtn">➕ افزودن فونت</button><button class="btn" id="expUserFontsBtn" disabled>⬇ خروجی فونت‌های من</button>
  </div>
  <div id="favBar1" class="fav-bar hidden"></div><div class="chips" id="catChips"></div><div class="chips" id="subChips"></div>
  <div id="cardsOutput"></div>
@@ -95,6 +96,30 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
 <footer id="foot"></footer>
 </main>
 <div id="toast" class="toast"></div>
+<div id="ufModal" class="modal-bg hidden">
+ <div class="modal-box" style="max-width:440px">
+  <div class="section-head"><h3 id="ufModalTitle" style="margin:0;font-size:16px">➕ افزودن فونت جدید</h3><button class="btn" id="ufClose" style="padding:4px 9px">✕</button></div>
+  <form id="ufForm" novalidate>
+   <div class="uf-field"><label for="ufName">نام فونت *</label><input id="ufName" class="field" maxlength="60" placeholder="مثلاً: Vazirmatn یا Inter" autocomplete="off"><div id="ufInstallStatus" class="uf-hint">نام دقیق خانواده فونت نصب‌شده روی سیستم را وارد کنید.</div><div id="ufNameErr" class="uf-err"></div></div>
+   <div class="uf-field"><label for="ufUrl">لینک صفحه خرید یا دانلود فونت *</label><input id="ufUrl" class="field" type="url" maxlength="300" dir="ltr" placeholder="https://example.com"><div id="ufUrlErr" class="uf-err"></div></div>
+   <div class="uf-field"><label>نوع مجوز *</label><div style="display:flex;gap:14px;padding:4px 0"><label style="display:flex;align-items:center;gap:6px;font-weight:500;cursor:pointer"><input type="radio" name="ufLic" value="free" checked> آزاد (Free)</label><label style="display:flex;align-items:center;gap:6px;font-weight:500;cursor:pointer"><input type="radio" name="ufLic" value="commercial"> تجاری (Commercial)</label></div></div>
+   <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+    <div class="uf-field"><label for="ufLang">زبان *</label><select id="ufLang" class="field"><option value="fa">فارسی (fa)</option><option value="en">English (en)</option></select></div>
+    <div class="uf-field"><label for="ufCat">دسته‌بندی *</label><select id="ufCat" class="field"></select></div>
+   </div>
+   <div class="uf-field"><label for="ufSub">زیردسته (اختیاری)</label><select id="ufSub" class="field"></select></div>
+   <div class="uf-field">
+    <label>وزن‌ها و استایل‌های قابل نمایش (در کنار Regular)</label>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;padding:4px 0;font-size:13px">
+     <label style="display:flex;align-items:center;gap:5px;font-weight:500;cursor:pointer"><input type="checkbox" id="ufStBold"> Bold (ضخیم)</label>
+     <label style="display:flex;align-items:center;gap:5px;font-weight:500;cursor:pointer"><input type="checkbox" id="ufStItalic"> Italic (کج)</label>
+     <label style="display:flex;align-items:center;gap:5px;font-weight:500;cursor:pointer"><input type="checkbox" id="ufStLight"> Light (نازک)</label>
+    </div>
+   </div>
+   <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px"><button type="button" class="btn" id="ufCancel">انصراف</button><button type="submit" class="btn primary">ذخیره فونت</button></div>
+  </form>
+ </div>
+</div>
 <input type="file" id="impFile" accept=".json,application/json" style="display:none">
 <div id="bmModal" class="modal-bg hidden">
  <div class="modal-box">
@@ -125,7 +150,23 @@ let collections=Array.isArray(S0.collections)&&S0.collections.length
 const state={lang:S0.lang==='en'?'en':'fa',cat:'all',sub:'all',q:'',lic:'all',fav:false,favId:'all',styleIdx:{},text:String(S0.text||''),size:+S0.size||28};
 function inAnyCol(k){return collections.some(c=>c.items.includes(k))}
 function allSavedKeys(){const s=new Set();collections.forEach(c=>c.items.forEach(k=>s.add(k)));return s}
-function persist(){try{localStorage.setItem(KEY,JSON.stringify({app_id:APP_ID,version:2,lang:state.lang,collections,text:state.text,size:state.size}))}catch(_){}}
+let userFonts={fa:Array.isArray(S0.userFonts&&S0.userFonts.fa)?S0.userFonts.fa:[],en:Array.isArray(S0.userFonts&&S0.userFonts.en)?S0.userFonts.en:[]};
+function extractGoogleFam(u){
+ const raw=u.download_url||u.buy_url||'';
+ const m=raw.match(/fonts\.google\.com\/(?:noto\/)?specimen\/([^/?#]+)/i);
+ return m?decodeURIComponent(m[1].replace(/\+/g,' ')):null;
+}
+function toRuntimeFont(u){
+ const rawSt=Array.isArray(u.styles)&&u.styles.length?u.styles:[{label:'Regular',css_family:u.name,weight:400,italic:false}];
+ const stList=rawSt.map(s=>({l:s.label||'Regular',f:s.css_family||u.name,w:s.weight||400,i:s.italic?1:0}));
+ const gf=extractGoogleFam(u);
+ return{id:u.id,n:u.name,c:u.category,s:u.sub||'',eq:[],st:stList,lic:u.license==='commercial'?'commercial':'free',m:gf?'web':'local',wp:gf?'google':null,wf:gf,dl:u.license==='free'?u.download_url:null,buy:u.license==='commercial'?u.buy_url:null,_user:true,_q:norm(u.name)};
+}
+function syncUserFontsToLangs(){
+ ['fa','en'].forEach(lg=>{if(!LANGS[lg])return;LANGS[lg].fonts=LANGS[lg].fonts.filter(f=>!f._user);userFonts[lg].forEach(u=>LANGS[lg].fonts.unshift(toRuntimeFont(u)))});
+ const expBtn=$('#expUserFontsBtn');if(expBtn)expBtn.disabled=(userFonts.fa.length+userFonts.en.length)===0;
+}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify({app_id:APP_ID,version:2,lang:state.lang,collections,userFonts,text:state.text,size:state.size}))}catch(_){}}
 Object.values(LANGS).forEach(L=>L.fonts.forEach(f=>{f._q=norm(f.q)}));
 const byKey=new Map(),out=$('#cardsOutput'),out2=$('#textOutput');
 const keyOf=f=>state.lang+':'+f.id;
@@ -207,9 +248,16 @@ function hydrate(card){const k=card.dataset.k,f=byKey.get(k);if(!f)return;
     el.innerHTML='<svg viewBox="0 0 '+f.svg[0]+' '+f.svg[1]+'" style="width:100%;max-height:54px;height:auto;display:block;fill:currentColor" role="img" aria-label="'+esc(f.n)+'"><path d="'+f.svg[2]+'"/></svg>';
     tx.textContent='نمایهٔ برداری فونت (نصب‌نشده روی سیستم)';
    }else{
-    el.classList.add('dim');
-    el.textContent=isT2?(state.text||SAMPLES[state.lang]||''):(SAMPLES[state.lang]||'');
-    tx.textContent=isT2&&card.querySelector('.row a')?'فونت روی سیستم شما نیست؛ برای تست با متن خودت از دکمه‌های پایین کارت (صفحهٔ فونت / خرید) استفاده کن':'پیش‌نمایش ندارد: فونت روی سیستم شما نیست';
+    if(f._user){
+     el.classList.remove('dim');
+     el.style.fontFamily='"'+String(st.f).replace(/"/g,'')+'",var(--font)';
+     el.textContent=isT2?(state.text||SAMPLES[state.lang]||''):(SAMPLES[state.lang]||'');
+     tx.textContent='فونت افزوده‌شده توسط شما (در صورت نصب روی سیستم نمایش داده می‌شود)';
+    }else{
+     el.classList.add('dim');
+     el.textContent=isT2?(state.text||SAMPLES[state.lang]||''):(SAMPLES[state.lang]||'');
+     tx.textContent=isT2&&card.querySelector('.row a')?'فونت روی سیستم شما نیست؛ برای تست با متن خودت از دکمه‌های پایین کارت (صفحهٔ فونت / خرید) استفاده کن':'پیش‌نمایش ندارد: فونت روی سیستم شما نیست';
+    }
    }
   }else{
    el.classList.remove('dim');
@@ -233,8 +281,8 @@ function cardHTML(f,t2){
 <div class="card-top"><div class="titlebox"><h3 class="fname" dir="auto" data-copy="${esc(f.n)}" style="cursor:pointer" title="کلیک برای کپی نام فونت">${esc(f.n)} <span style="font-size:12px;opacity:.55">📋</span></h3>${meta?`<div class="muted small" dir="auto">${esc(meta)}</div>`:''}</div><button class="bookmark${saved?' saved':''}" data-bm title="افزودن به گلچین من">${saved?'★':'☆'}</button></div>
 <div class="sample dim" dir="${t2?'auto':state.lang==='fa'?'rtl':'ltr'}">${esc(t2?(state.text||SAMPLES[state.lang]||''):(SAMPLES[state.lang]||''))}</div>
 <div class="status muted small">در حال بارگذاری…</div>${chips}
-<div class="meta"><span class="badge" style="color:${lic[1]}" title="${esc(f.note||'')}">${lic[0]}</span>${f.add?'<span class="badge" style="color:var(--accent)">پیشنهادی</span>':''}</div>
-${links?`<div class="row">${links}</div>`:''}</article>`}
+<div class="meta"><span class="badge" style="color:${lic[1]}" title="${esc(f.note||'')}">${lic[0]}</span>${f.add?'<span class="badge" style="color:var(--accent)">پیشنهادی</span>':''}${f._user?'<span class="badge" style="color:var(--green)">اضافه‌شده توسط شما</span>':''}</div>
+${(links||f._user)?`<div class="row">${links}${f._user?`<button class="btn" data-uf-edit="${esc(f.id)}" title="ویرایش فونت" style="padding:7px 10px">✏️</button><button class="btn" data-uf-del="${esc(f.id)}" title="حذف فونت" style="padding:7px 10px;color:var(--red)">✕</button>`:''}</div>`:''}<div class="uf-del-slot"></div></article>`}
 
 function inActiveFav(k){
  if(!state.fav)return true;
@@ -434,6 +482,130 @@ $('#impFile').onchange=e=>{
  };
  reader.readAsText(file);
 };
+
+let editingUfId=null;
+const normUniq=s=>String(s||'').toLowerCase().replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[\s\-_]+/g,'');
+function isDupName(name,ignoreId){
+ const t=normUniq(name);if(!t)return false;
+ for(const lg of ['fa','en']){
+  for(const f of ((LANGS[lg]&&LANGS[lg].fonts)||[])){
+   if(ignoreId&&f.id===ignoreId)continue;
+   if(normUniq(f.n)===t||normUniq(f.id)===t)return true;
+   if(Array.isArray(f.eq)&&f.eq.some(x=>normUniq(x)===t))return true;
+  }
+  for(const u of (userFonts[lg]||[])){
+   if(ignoreId&&u.id===ignoreId)continue;
+   if(normUniq(u.name)===t||normUniq(u.id)===t)return true;
+  }
+ }
+ return false;
+}
+function checkUrlErr(raw){
+ const v=String(raw||'').trim();
+ if(!v)return 'وارد کردن لینک صفحه فونت الزامی است.';
+ if(v.length>300)return 'طول لینک نباید بیشتر از ۳۰۰ کاراکتر باشد.';
+ let u;try{u=new URL(v)}catch(_){return 'لینک واردشده معتبر نیست.'}
+ if(u.protocol!=='http:'&&u.protocol!=='https:')return 'فقط لینک‌های http یا https مجاز هستند.';
+ if((u.pathname===''||u.pathname==='/')&&!u.search&&!u.hash)return 'لطفاً آدرس صفحه اختصاصی همان فونت را وارد کنید، نه صفحه اصلی سایت.';
+ return '';
+}
+function updInstHint(){
+ const name=$('#ufName').value.trim(),url=$('#ufUrl').value.trim(),box=$('#ufInstallStatus');
+ const gf=extractGoogleFam({download_url:url});
+ if(gf){
+  box.textContent='✓ فونت Google Fonts تشخیص داده شد — پیش‌نمایش زنده بارگذاری می‌شود';
+  box.style.color='var(--green)';
+  return;
+ }
+ if(!name){box.textContent='نام دقیق خانواده فونت نصب‌شده روی سیستم یا لینک Google Fonts را وارد کنید.';box.style.color='var(--muted)';return}
+ const loc=findInstalled({id:'tmp',n:name,eq:[]},{f:name});
+ if(loc){
+  box.textContent=loc.approx?'✓ فونت مشابه روی سیستم پیدا شد: '+loc.name:'✓ روی سیستم شما پیدا شد';
+  box.style.color='var(--green)';
+ }else{
+  box.textContent='✗ روی سیستم پیدا نشد (اگر نصب است، پس از ذخیره نمایش داده می‌شود)';
+  box.style.color='var(--orange)';
+ }
+}
+function fillUfCats(lg,selCat,selSub){
+ const cats=(LANGS[lg]&&LANGS[lg].categories)||[],catSel=$('#ufCat');
+ catSel.innerHTML=cats.map(c=>'<option value="'+esc(c.id)+'">'+esc(lab(c.label))+'</option>').join('');
+ if(selCat&&cats.some(c=>c.id===selCat))catSel.value=selCat;
+ fillUfSubs(lg,catSel.value,selSub);
+}
+function fillUfSubs(lg,catId,selSub){
+ const cat=((LANGS[lg]&&LANGS[lg].categories)||[]).find(c=>c.id===catId);
+ const subs=(cat&&Array.isArray(cat.subs))?cat.subs:[],subSel=$('#ufSub');
+ subSel.innerHTML='<option value="">— بدون زیردسته —</option>'+subs.map(s=>'<option value="'+esc(s.id)+'">'+esc(lab(s.label))+'</option>').join('');
+ if(selSub&&subs.some(s=>s.id===selSub))subSel.value=selSub;
+}
+function makeUfSlug(name){
+ const base=String(name||'').toLowerCase().trim().replace(/[^a-z0-9\u0600-\u06ff]+/g,'-').replace(/^-+|-+$/g,'')||'font';
+ let id='user-'+base,n=2;
+ const has=c=>['fa','en'].some(l=>(LANGS[l]&&LANGS[l].fonts.some(f=>f.id===c))||(userFonts[l]&&userFonts[l].some(u=>u.id===c)));
+ while(has(id)){id='user-'+base+'-'+n;n++}
+ return id;
+}
+function openUfModal(obj,lg){
+ editingUfId=obj?obj.id:null;
+ $('#ufModalTitle').textContent=obj?'✏️ ویرایش فونت':'➕ افزودن فونت جدید';
+ $('#ufNameErr').textContent='';$('#ufUrlErr').textContent='';
+ $('#ufName').value=obj?obj.name:'';$('#ufUrl').value=obj?(obj.buy_url||obj.download_url||''):'';
+ const lv=obj?obj.license:'free';
+ document.querySelectorAll('input[name="ufLic"]').forEach(r=>r.checked=(r.value===lv));
+ const stArr=(obj&&Array.isArray(obj.styles))?obj.styles:[];
+ $('#ufStBold').checked=stArr.some(s=>s.weight>=700&&!s.italic);
+ $('#ufStItalic').checked=stArr.some(s=>!!s.italic);
+ $('#ufStLight').checked=stArr.some(s=>s.weight<=300);
+ const curL=lg||state.lang;$('#ufLang').value=curL;
+ fillUfCats(curL,obj?obj.category:null,obj?obj.sub:null);
+ updInstHint();$('#ufModal').classList.remove('hidden');$('#ufName').focus();
+}
+$('#addFontBtn').onclick=()=>openUfModal(null,state.lang);
+$('#ufClose').onclick=$('#ufCancel').onclick=()=>$('#ufModal').classList.add('hidden');
+$('#ufModal').onclick=e=>{if(e.target.id==='ufModal')$('#ufModal').classList.add('hidden')};
+$('#ufName').oninput=()=>{$('#ufNameErr').textContent='';updInstHint()};
+$('#ufUrl').oninput=()=>{$('#ufUrlErr').textContent='';updInstHint()};
+$('#ufLang').onchange=()=>fillUfCats($('#ufLang').value,null,null);
+$('#ufCat').onchange=()=>fillUfSubs($('#ufLang').value,$('#ufCat').value,null);
+$('#ufForm').onsubmit=e=>{
+ e.preventDefault();
+ const name=$('#ufName').value.trim(),url=$('#ufUrl').value.trim();
+ const licEl=document.querySelector('input[name="ufLic"]:checked');
+ const lic=licEl?licEl.value:'free';
+ const lg=$('#ufLang').value==='en'?'en':'fa',cat=$('#ufCat').value,sub=$('#ufSub').value||null;
+ let err=false;
+ if(!name){$('#ufNameErr').textContent='وارد کردن نام فونت الزامی است.';err=true}
+ else if(name.length>60){$('#ufNameErr').textContent='نام فونت نباید بیشتر از ۶۰ کاراکتر باشد.';err=true}
+ else if(isDupName(name,editingUfId)){$('#ufNameErr').textContent='فونتی با این نام یا نام معادل از قبل در فهرست وجود دارد.';err=true}
+ const uErr=checkUrlErr(url);if(uErr){$('#ufUrlErr').textContent=uErr;err=true}
+ if(!cat||err)return;
+const styles=[{label:'Regular',css_family:name,weight:400,italic:false}];
+ if($('#ufStLight').checked)styles.push({label:'Light',css_family:name,weight:300,italic:false});
+ if($('#ufStBold').checked)styles.push({label:'Bold',css_family:name,weight:700,italic:false});
+ if($('#ufStItalic').checked)styles.push({label:'Italic',css_family:name,weight:400,italic:true});
+ const entry={id:editingUfId||makeUfSlug(name),name:name,category:cat,sub:sub,license:lic,buy_url:lic==='commercial'?url:null,download_url:lic==='free'?url:null,added_from:'user',needs_review:true,styles:styles};
+if(editingUfId){userFonts.fa=userFonts.fa.filter(x=>x.id!==editingUfId);userFonts.en=userFonts.en.filter(x=>x.id!==editingUfId)}
+userFonts[lg].unshift(entry);syncUserFontsToLangs();persist();$('#ufModal').classList.add('hidden');
+if(state.lang!==lg){state.lang=lg;state.cat=state.sub='all'}
+full();toast(editingUfId?'فونت ویرایش شد':'فونت «'+name+'» به فهرست اضافه شد');
+};
+document.addEventListener('click',e=>{
+const ed=e.target.closest('[data-uf-edit]');
+if(ed){for(const lg of ['fa','en']){const f=userFonts[lg].find(x=>x.id===ed.dataset.ufEdit);if(f){openUfModal(f,lg);break}}return}
+const dl=e.target.closest('[data-uf-del]');
+ if(dl){const card=dl.closest('.data-card');const slot=card&&card.querySelector('.uf-del-slot');if(slot)slot.innerHTML='<div class="uf-del-box"><span>این فونت حذف شود؟</span><span style="display:flex;gap:6px"><button class="btn" data-uf-confirm="'+esc(dl.dataset.ufDel)+'" style="padding:3px 9px;font-size:12px;background:var(--red);color:#fff;border-color:transparent">بله، حذف</button><button class="btn" data-uf-cancel-del style="padding:3px 9px;font-size:12px">انصراف</button></span></div>';return}
+if(e.target.closest('[data-uf-cancel-del]')){const slot=e.target.closest('.uf-del-slot');if(slot)slot.innerHTML='';return}
+const cf=e.target.closest('[data-uf-confirm]');
+if(cf){const fid=cf.dataset.ufConfirm;userFonts.fa=userFonts.fa.filter(x=>x.id!==fid);userFonts.en=userFonts.en.filter(x=>x.id!==fid);collections.forEach(c=>{c.items=c.items.filter(k=>!k.endsWith(':'+fid))});syncUserFontsToLangs();persist();full();toast('فونت حذف شد')}
+});
+$('#expUserFontsBtn').onclick=()=>{
+const payload=JSON.stringify({fa:userFonts.fa,en:userFonts.en},null,2),d=new Date();
+const fname='user_fonts_'+d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+'.json';
+try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([payload],{type:'application/json'}));a.download=fname;a.click();toast('فایل '+fname+' دانلود شد')}catch(_){}
+if(navigator.clipboard)navigator.clipboard.writeText(payload).catch(()=>{});
+};
+syncUserFontsToLangs();full();
 })();
 </script>
 </body>
