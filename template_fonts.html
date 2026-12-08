@@ -37,7 +37,24 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
 .bookmark{border:1px solid var(--line);border-radius:10px;background:var(--panel2);padding:5px 9px;font-size:19px}.bookmark.saved{color:#ffca45;background:#463b1d;border-color:#9b7927}
 .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--panel2);border:1px solid var(--line);padding:10px 16px;border-radius:12px;display:none;z-index:12}
 .empty{padding:26px;text-align:center;color:var(--muted)}footer{text-align:center;color:var(--muted);padding:18px;font-size:12px}
-@media(max-width:640px){.shell{padding:12px}.header{flex-direction:column;align-items:stretch}.actions{margin-inline-start:0}.panel{padding:15px}.titles h1{font-size:17px}.data-grid{grid-template-columns:1fr}.search{flex-basis:100%}}
+.fav-bar{display:flex;flex-wrap:wrap;gap:7px;align-items:center;padding:10px 12px;margin:0 0 12px;background:var(--bg);border:1px solid var(--line);border-radius:13px}
+.fav-bar.hidden{display:none}
+.modal-bg{position:fixed;inset:0;background:#0008;display:grid;place-items:center;z-index:50;padding:16px}
+.modal-bg.hidden{display:none}
+.modal-box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;width:100%;max-width:360px;box-shadow:var(--shadow)}
+.modal-list{display:grid;gap:8px;margin:12px 0;max-height:240px;overflow:auto}
+.modal-item{display:flex;align-items:center;gap:9px;padding:8px 10px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;cursor:pointer}
+#specimen .sample{font-size:var(--ts1,22px)}
+#specimen .sample svg{max-height:calc(var(--ts1,22px) * 2.45) !important}
+#appFrame.mobile-view{max-width:415px;margin:18px auto;border:2px solid var(--line);border-radius:28px;background:var(--bg);box-shadow:0 24px 60px #0006;overflow:hidden}
+#appFrame.mobile-view .shell{padding:12px}
+#appFrame.mobile-view .header{flex-direction:column;align-items:stretch}
+#appFrame.mobile-view .actions{margin-inline-start:0}
+#appFrame.mobile-view .panel{padding:14px}
+#appFrame.mobile-view .titles h1{font-size:17px}
+#appFrame.mobile-view .data-grid{grid-template-columns:1fr}
+#appFrame.mobile-view .search{flex-basis:100%}
+@media(max-width:640px){#mobBtn{display:none}.shell{padding:12px}.header{flex-direction:column;align-items:stretch}.actions{margin-inline-start:0}.panel{padding:15px}.titles h1{font-size:17px}.data-grid{grid-template-columns:1fr}.search{flex-basis:100%}}
 </style>
 </head>
 <body>
@@ -46,7 +63,7 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
 <header class="header">
  <div class="identity"><div class="brand-cluster"><div class="logo">🔤</div></div>
   <div class="titles"><h1 id="appTitle"></h1><p id="appSub"></p><a class="brand-link" id="brandLink" target="_blank" rel="noopener"></a></div></div>
- <div class="actions"><button id="themeBtn" class="btn" title="تیره / روشن">🌙</button>
+ <div class="actions"><button id="themeBtn" class="btn" title="تیره / روشن">🌙</button><button id="mobBtn" class="btn" title="نمای موبایل / دسکتاپ">📱</button>
   <div class="links-wrap"><button id="linksBtn" class="btn">🔗 پیوندها</button><div id="linksMenu" class="links-menu hidden"></div></div></div>
 </header>
 <nav class="nav"><button class="tab active" data-view="specimen">🔤 نمایه فونت‌ها</button><button class="tab" data-view="mytext">✍️ متن من</button></nav>
@@ -57,9 +74,9 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
   <div class="view-switch lang-switch"><button class="btn" data-lang="fa">فارسی</button><button class="btn" data-lang="en">English</button></div>
   <input class="field search" id="q" type="search" placeholder="جستجوی نام فونت…" autocomplete="off">
   <select class="field" id="licSel"><option value="all">همهٔ مجوزها</option><option value="free">آزاد</option><option value="commercial">تجاری</option></select>
-  <button class="btn" id="favBtn">⭐ گلچین من</button>
+  <label class="tools2 muted small">اندازه <input type="range" id="sizeR1" min="18" max="48" value="22"> <span id="sizeV1">22</span></label><button class="btn" id="favBtn">⭐ گلچین من</button>
  </div>
- <div class="chips" id="catChips"></div><div class="chips" id="subChips"></div>
+ <div id="favBar1" class="fav-bar hidden"></div><div class="chips" id="catChips"></div><div class="chips" id="subChips"></div>
  <div id="cardsOutput"></div>
 </div></section>
 
@@ -72,12 +89,23 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
   <button class="btn" id="sampleBtn">جملهٔ نمونه</button>
   <button class="btn" id="favBtn2">⭐ گلچین من</button>
  </div>
- <div class="chips" id="catChips2"></div><div class="chips" id="subChips2"></div>
+ <div id="favBar2" class="fav-bar hidden"></div><div class="chips" id="catChips2"></div><div class="chips" id="subChips2"></div>
  <div id="textOutput" class="t2"></div>
 </div></section>
 <footer id="foot"></footer>
 </main>
 <div id="toast" class="toast"></div>
+<input type="file" id="impFile" accept=".json,application/json" style="display:none">
+<div id="bmModal" class="modal-bg hidden">
+ <div class="modal-box">
+  <div class="section-head"><h3 id="bmTitle" style="margin:0;font-size:16px">انتخاب دسته گلچین</h3><button class="btn" id="bmClose" style="padding:4px 9px">✕</button></div>
+  <div id="bmList" class="modal-list"></div>
+  <div style="display:flex;gap:6px;margin-top:8px">
+   <input id="bmNewName" class="field" style="flex:1;padding:7px 10px;font-size:13px" placeholder="نام دسته جدید (حداکثر ۱۰ دسته)…">
+   <button class="btn primary" id="bmAddBtn" style="padding:7px 11px;font-size:13px">+ افزودن</button>
+  </div>
+ </div>
+</div>
 </div>
 <script>
 (()=>{
@@ -91,9 +119,13 @@ const CFG=B.app||{},LANGS=B.langs,SAMPLES=B.samples||{};
 const APP_ID=String(B.app_id||'font_specimen'),KEY=`fc_${APP_ID}_data`;
 function readStore(){try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');return o&&typeof o==='object'&&!Array.isArray(o)&&(!o.app_id||o.app_id===APP_ID)?o:{}}catch(_){return{}}}
 const S0=readStore();
-const state={lang:S0.lang==='en'?'en':'fa',cat:'all',sub:'all',q:'',lic:'all',fav:false,styleIdx:{},text:String(S0.text||''),size:+S0.size||28};
-const bookmarks=new Set(Array.isArray(S0.bookmarks)?S0.bookmarks:[]);
-function persist(){try{localStorage.setItem(KEY,JSON.stringify({app_id:APP_ID,version:1,lang:state.lang,bookmarks:[...bookmarks],text:state.text,size:state.size}))}catch(_){}}
+let collections=Array.isArray(S0.collections)&&S0.collections.length
+ ?S0.collections.slice(0,10).map((c,i)=>({id:String(c.id||'c'+i),name:String(c.name||'دسته '+(i+1)),items:Array.isArray(c.items)?[...new Set(c.items)]:[]}))
+ :[{id:'c1',name:'گلچین من',items:Array.isArray(S0.bookmarks)?[...new Set(S0.bookmarks)]:[]}];
+const state={lang:S0.lang==='en'?'en':'fa',cat:'all',sub:'all',q:'',lic:'all',fav:false,favId:'all',styleIdx:{},text:String(S0.text||''),size:+S0.size||28};
+function inAnyCol(k){return collections.some(c=>c.items.includes(k))}
+function allSavedKeys(){const s=new Set();collections.forEach(c=>c.items.forEach(k=>s.add(k)));return s}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify({app_id:APP_ID,version:2,lang:state.lang,collections,text:state.text,size:state.size}))}catch(_){}}
 Object.values(LANGS).forEach(L=>L.fonts.forEach(f=>{f._q=norm(f.q)}));
 const byKey=new Map(),out=$('#cardsOutput'),out2=$('#textOutput');
 const keyOf=f=>state.lang+':'+f.id;
@@ -102,7 +134,30 @@ let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.style.display
 /* ---------- font availability ---------- */
 const cv=document.createElement('canvas').getContext('2d');
 const tw=(font,t)=>{cv.font='72px '+font;return cv.measureText(t).width};
-function isInstalled(fam){const t=SAMPLES[state.lang]||'abc';const q='"'+fam.replace(/"/g,'')+'"';return['serif','sans-serif','monospace'].some(b=>tw(q+','+b,t)!==tw(b,t))}
+const foundFam={};
+function checkOne(fam){
+ if(!fam)return false;
+ const t='ژاله صبح زود با ذوق، آش گرم و کش abcdefghij 12345';
+ const q='"'+String(fam).replace(/"/g,'')+'"';
+ return['serif','sans-serif','monospace'].some(b=>tw(q+','+b,t)!==tw(b,t));
+}
+function findInstalled(f,st){
+ const key=(f&&f.id||'')+':'+(st&&st.f||'');
+ if(key in foundFam)return foundFam[key];
+ const exact=[st&&st.f,f&&f.n].filter(Boolean);
+ for(const e of exact){if(checkOne(e))return foundFam[key]={name:e,approx:false}}
+ const raw=[...exact,...(f&&f.eq||[])];
+ const cands=[];
+ for(const r of raw){
+  const s=String(r).trim();
+  const base=s.replace(/^(MS|B |B|IR|Iran|Mj_|A |2 )/i,'').replace(/(-FD| FD| FaNum|-Regular| Regular|-Medium| Medium|-Bold| Bold)$/i,'').trim();
+  if(!base)continue;
+  cands.push(base,base+' Regular',base+'-Regular',base+' Medium',base+' Bold',base+' FD',base+'-FD',base+' FaNum','B '+base,'B'+base,'IR'+base,'IR '+base,'MS'+base,'MS '+base,'Iran'+base,'Mj_'+base,'A '+base);
+ }
+ for(const c of [...new Set(cands)]){if(checkOne(c))return foundFam[key]={name:c,approx:true}}
+ return foundFam[key]=null;
+}
+function isInstalled(fam){return checkOne(fam)}
 const gl={};
 function loadGoogle(fam){if(gl[fam])return gl[fam];
  return gl[fam]=new Promise(res=>{const enc=encodeURIComponent(fam).replace(/%20/g,'+'),t=SAMPLES[state.lang]||'abc';
@@ -111,43 +166,94 @@ function loadGoogle(fam){if(gl[fam])return gl[fam];
    l.onerror=()=>{l.remove();fail()};document.head.appendChild(l)};
   mk('https://fonts.googleapis.com/css2?family='+enc+':wght@400;700&display=swap',()=>mk('https://fonts.googleapis.com/css2?family='+enc+'&display=swap',()=>res(false)))})}
 const isG=f=>f.m==='web'&&f.wp==='google'&&f.wf;
+const repoFonts={};
+function loadRepoFont(f){
+ if(repoFonts[f.id])return repoFonts[f.id];
+ const fam='repo-'+f.id;
+ const st=document.createElement('style');
+ st.textContent='@font-face{font-family:"'+fam+'";src:url("'+f.furl+'");font-display:swap}';
+ document.head.appendChild(st);
+ return repoFonts[f.id]=document.fonts.load('16px "'+fam+'"').then(()=>true).catch(()=>false);
+}
 const famCache={};
-function ensure(f,st){const k=isG(f)?'g:'+f.wf:'l:'+st.f;if(famCache[k])return famCache[k];
- return famCache[k]=isG(f)?loadGoogle(f.wf).then(ok=>ok?'live':(isInstalled(st.f)?'local':'missing')):Promise.resolve(isInstalled(st.f)?'local':'missing')}
-const stack=(f,st)=>(isG(f)?'"'+f.wf.replace(/"/g,'')+'",':'')+'"'+String(st.f).replace(/"/g,'')+'"';
+function ensure(f,st){
+ const loc=findInstalled(f,st);
+ const k=f.furl?'r:'+f.id:(isG(f)?'g:'+f.wf:'l:'+(loc?loc.name:st.f));
+ if(famCache[k])return famCache[k];
+ if(f.furl)return famCache[k]=loadRepoFont(f).then(ok=>ok?'repo':'missing');
+ const resLoc=loc?(loc.approx?'approx':'local'):'missing';
+ return famCache[k]=isG(f)?loadGoogle(f.wf).then(ok=>ok?'live':resLoc):Promise.resolve(resLoc);
+}
+const stack=(f,st)=>{
+ const loc=findInstalled(f,st);
+ const arr=[];
+ if(f.furl)arr.push('"repo-'+f.id+'"');
+ if(isG(f))arr.push('"'+f.wf.replace(/"/g,'')+'"');
+ if(loc)arr.push('"'+loc.name.replace(/"/g,'')+'"');
+ arr.push('"'+String(st.f).replace(/"/g,'')+'"');
+ return arr.join(',');
+};
 function hydrate(card){const k=card.dataset.k,f=byKey.get(k);if(!f)return;
- const st=(f.st&&f.st[state.styleIdx[k]||0])||{f:f.n,w:400,i:0};
+ const st=(f.st&&f.st[state.styleIdx[k]||0])||{f:f.n,w:400,i:0},isT2=!!card.closest('.t2');
  ensure(f,st).then(s=>{const el=card.querySelector('.sample'),tx=card.querySelector('.status');
-  if(s==='missing'){el.classList.add('dim');el.style.fontFamily=el.style.fontWeight=el.style.fontStyle='';tx.textContent=card.closest('.t2')&&card.querySelector('.row a')?'فونت روی سیستم شما نیست؛ برای تست با متن خودت از دکمه‌های پایین کارت (صفحهٔ فونت / خرید) استفاده کن':'پیش‌نمایش ندارد: فونت روی سیستم شما نیست'}
-  else{el.classList.remove('dim');el.style.fontFamily=stack(f,st);el.style.fontWeight=st.w;el.style.fontStyle=st.i?'italic':'normal';tx.textContent=s==='live'?'نمایش زنده (وب)':'از فونت نصب‌شده روی سیستم شما'}})}
+  if(s==='missing'){
+   el.style.fontFamily=el.style.fontWeight=el.style.fontStyle='';
+   if(!isT2&&f.img){
+    el.classList.remove('dim');
+    el.innerHTML='<img src="'+f.img+'" alt="'+esc(f.n)+'" style="max-width:100%;max-height:calc(var(--ts1,22px) * 2.6);height:auto;display:block;border-radius:6px">';
+    tx.textContent='تصویر نمونهٔ فونت (نصب‌نشده روی سیستم)';
+   }else if(!isT2&&f.svg&&f.svg.length===3){
+    el.classList.remove('dim');
+    el.innerHTML='<svg viewBox="0 0 '+f.svg[0]+' '+f.svg[1]+'" style="width:100%;max-height:54px;height:auto;display:block;fill:currentColor" role="img" aria-label="'+esc(f.n)+'"><path d="'+f.svg[2]+'"/></svg>';
+    tx.textContent='نمایهٔ برداری فونت (نصب‌نشده روی سیستم)';
+   }else{
+    el.classList.add('dim');
+    el.textContent=isT2?(state.text||SAMPLES[state.lang]||''):(SAMPLES[state.lang]||'');
+    tx.textContent=isT2&&card.querySelector('.row a')?'فونت روی سیستم شما نیست؛ برای تست با متن خودت از دکمه‌های پایین کارت (صفحهٔ فونت / خرید) استفاده کن':'پیش‌نمایش ندارد: فونت روی سیستم شما نیست';
+   }
+  }else{
+   el.classList.remove('dim');
+   el.textContent=isT2?(state.text||SAMPLES[state.lang]||''):(SAMPLES[state.lang]||'');
+   el.style.fontFamily=stack(f,st);el.style.fontWeight=st.w;el.style.fontStyle=st.i?'italic':'normal';
+   const loc=findInstalled(f,st);
+   tx.textContent=s==='repo'?'نمایش زنده (فونت مخزن)':(s==='live'?'نمایش زنده (وب)':(s==='approx'&&loc?'نمایش با فونت مشابه سیستم: '+loc.name:'از فونت نصب‌شده روی سیستم شما'));
+  }
+ })}
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){obs.unobserve(e.target);hydrate(e.target)}}),{rootMargin:'300px'});
 
 /* ---------- rendering ---------- */
 function cardHTML(f,t2){
- const k=keyOf(f),idx=state.styleIdx[k]||0,saved=bookmarks.has(k);
+ const k=keyOf(f),idx=state.styleIdx[k]||0,saved=inAnyCol(k);
  const meta=[f.eq&&f.eq.length?'≈ '+f.eq.join('، '):'',f.x?'+ '+f.x:'',f.by||''].filter(Boolean).join(' · ');
  const lic={free:['آزاد','var(--green)'],commercial:['تجاری','var(--orange)'],personal:['شخصی','var(--red)']}[f.lic]||['مجوز نامشخص','var(--muted)'];
  const chips=f.st&&f.st.length>1?`<div class="chips" style="margin:6px 0 0">${f.st.map((s,i)=>`<button class="chip${i===idx?' active':''}" data-style="${i}">${esc(s.l)}</button>`).join('')}</div>`:'';
  const A=(u,c,t)=>u?`<a class="btn${c}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`:'';
  const links=A(f.buy,' primary',t2?'🛒 صفحه خرید و تست':'🛒 خرید')+A(f.dl,'','⬇ دانلود')+A(f.wu,'','🔗 صفحه فونت');
  return `<article class="data-card" data-k="${esc(k)}">
-<div class="card-top"><div class="titlebox"><h3 class="fname" dir="auto">${esc(f.n)}</h3>${meta?`<div class="muted small" dir="auto">${esc(meta)}</div>`:''}</div><button class="bookmark${saved?' saved':''}" data-bm title="افزودن به گلچین من">${saved?'★':'☆'}</button></div>
+<div class="card-top"><div class="titlebox"><h3 class="fname" dir="auto" data-copy="${esc(f.n)}" style="cursor:pointer" title="کلیک برای کپی نام فونت">${esc(f.n)} <span style="font-size:12px;opacity:.55">📋</span></h3>${meta?`<div class="muted small" dir="auto">${esc(meta)}</div>`:''}</div><button class="bookmark${saved?' saved':''}" data-bm title="افزودن به گلچین من">${saved?'★':'☆'}</button></div>
 <div class="sample dim" dir="${t2?'auto':state.lang==='fa'?'rtl':'ltr'}">${esc(t2?(state.text||SAMPLES[state.lang]||''):(SAMPLES[state.lang]||''))}</div>
 <div class="status muted small">در حال بارگذاری…</div>${chips}
 <div class="meta"><span class="badge" style="color:${lic[1]}" title="${esc(f.note||'')}">${lic[0]}</span>${f.add?'<span class="badge" style="color:var(--accent)">پیشنهادی</span>':''}</div>
 ${links?`<div class="row">${links}</div>`:''}</article>`}
 
+function inActiveFav(k){
+ if(!state.fav)return true;
+ if(state.favId==='all')return inAnyCol(k);
+ const col=collections.find(c=>c.id===state.favId);
+ return col?col.items.includes(k):inAnyCol(k);
+}
 function filtered(t2){const L=LANGS[state.lang],q=t2?'':norm(state.q),lc=t2?'all':state.lic;
- return L.fonts.filter(f=>(state.cat==='all'||f.c===state.cat)&&(state.sub==='all'||f.s===state.sub)&&(lc==='all'||f.lic===lc)&&(!state.fav||bookmarks.has(keyOf(f)))&&(!q||f._q.includes(q)))}
+ return L.fonts.filter(f=>(state.cat==='all'||f.c===state.cat)&&(state.sub==='all'||f.s===state.sub)&&(lc==='all'||f.lic===lc)&&inActiveFav(keyOf(f))&&(!q||f._q.includes(q)))}
 function renderChips(){const L=LANGS[state.lang],cnt={};L.fonts.forEach(f=>cnt[f.c]=(cnt[f.c]||0)+1);
  $('#catChips').innerHTML=`<button class="chip${state.cat==='all'?' active':''}" data-cat="all">همه (${L.fonts.length})</button>`+L.categories.map(c=>`<button class="chip${state.cat===c.id?' active':''}" data-cat="${esc(c.id)}">${esc(lab(c.label))} (${cnt[c.id]||0})</button>`).join('');
  const c=L.categories.find(x=>x.id===state.cat),sc={};L.fonts.filter(f=>f.c===state.cat).forEach(f=>sc[f.s]=(sc[f.s]||0)+1);
  const subs=c&&c.subs&&c.subs.length>1?c.subs:[];
  $('#subChips').innerHTML=subs.length?`<button class="chip${state.sub==='all'?' active':''}" data-sub="all">همهٔ زیردسته‌ها</button>`+subs.map(s=>`<button class="chip${state.sub===s.id?' active':''}" data-sub="${esc(s.id)}">${esc(lab(s.label))} (${sc[s.id]||0})</button>`).join(''):''}
 function render(){
- const list=filtered(),favN=[...bookmarks].filter(k=>k.startsWith(state.lang+':')).length;
+ const list=filtered(),favN=[...allSavedKeys()].filter(k=>k.startsWith(state.lang+':')).length;
  $('#count').textContent=list.length+' فونت';
  $('#favBtn').textContent='⭐ گلچین من ('+favN+')';$('#favBtn').classList.toggle('primary',state.fav);
+ renderFavBars();
  byKey.clear();
  const empty=`<div class="empty">${state.fav?'گلچین شما در این زبان خالی است؛ با ☆ روی کارت‌ها فونت اضافه کنید.':'فونتی با این فیلتر پیدا نشد.'}</div>`;
  const fill=(el,l,t2)=>{el.innerHTML=l.length?`<div class="data-grid">${l.map(f=>{byKey.set(keyOf(f),f);return cardHTML(f,t2)}).join('')}</div>`:empty;el.querySelectorAll('.data-card').forEach(c=>obs.observe(c))};
@@ -163,10 +269,7 @@ let qT;$('#q').oninput=e=>{clearTimeout(qT);qT=setTimeout(()=>{state.q=e.target.
 $('#licSel').onchange=e=>{state.lic=e.target.value;render()};
 $('#favBtn').onclick=$('#favBtn2').onclick=()=>{state.fav=!state.fav;render()};
 function cardClick(e){const card=e.target.closest('.data-card');if(!card)return;const k=card.dataset.k,sel='.data-card[data-k="'+k.replace(/"/g,'')+'"]';
- if(e.target.closest('[data-bm]')){const on=!bookmarks.has(k);on?bookmarks.add(k):bookmarks.delete(k);toast(on?'به گلچین من اضافه شد ⭐':'از گلچین من حذف شد');persist();
-  if(state.fav)return render();
-  document.querySelectorAll(sel+' [data-bm]').forEach(b=>{b.classList.toggle('saved',on);b.textContent=on?'★':'☆'});
-  $('#favBtn').textContent=$('#favBtn2').textContent='⭐ گلچین من ('+[...bookmarks].filter(x=>x.startsWith(state.lang+':')).length+')';return}
+ if(e.target.closest('[data-bm]')){openBmModal(k);return}
  const sb=e.target.closest('[data-style]');if(sb){const i=+sb.dataset.style;state.styleIdx[k]=i;document.querySelectorAll(sel).forEach(c=>{c.querySelectorAll('[data-style]').forEach(x=>x.classList.toggle('active',+x.dataset.style===i));hydrate(c)})}}
 out.onclick=out2.onclick=cardClick;
 document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===t.dataset.view))});
@@ -189,6 +292,148 @@ sr.oninput=()=>{setSize();clearTimeout(tT);tT=setTimeout(persist,400)};
 $('#sampleBtn').onclick=()=>{state.text=SAMPLES[state.lang]||'';mt.value=state.text;updText();persist()};
 setSize();
 full();
+
+const mobBtn=$('#mobBtn'),appFrame=$('#appFrame');
+if(mobBtn&&appFrame){
+ const setMob=on=>{appFrame.classList.toggle('mobile-view',on);mobBtn.textContent=on?'🖥️':'📱';mobBtn.classList.toggle('primary',on);try{localStorage.setItem(KEY+'_mob',on?'1':'0')}catch(_){}};
+ try{if(localStorage.getItem(KEY+'_mob')==='1')setMob(true)}catch(_){}
+ mobBtn.addEventListener('click',()=>setMob(!appFrame.classList.contains('mobile-view')));
+}
+const sizeR1=$('#sizeR1'),sizeV1=$('#sizeV1'),specSec=$('#specimen');
+if(sizeR1&&sizeV1&&specSec){
+ const applyS1=v=>{sizeV1.textContent=v;specSec.style.setProperty('--ts1',v+'px');try{localStorage.setItem(KEY+'_s1',v)}catch(_){}};
+ try{const sv=localStorage.getItem(KEY+'_s1');if(sv){sizeR1.value=sv;applyS1(sv)}}catch(_){}
+ sizeR1.addEventListener('input',()=>applyS1(sizeR1.value));
+}
+document.addEventListener('click',e=>{
+ const cp=e.target.closest('[data-copy]');
+ if(cp&&navigator.clipboard){
+  navigator.clipboard.writeText(cp.dataset.copy).then(()=>toast('نام فونت کپی شد: '+cp.dataset.copy));
+ }
+});
+
+let activeBmKey=null;
+function syncCardStar(k){
+ const on=inAnyCol(k),sel='.data-card[data-k="'+k.replace(/"/g,'')+'"]';
+ document.querySelectorAll(sel+' [data-bm]').forEach(b=>{b.classList.toggle('saved',on);b.textContent=on?'★':'☆'});
+ const favN=[...allSavedKeys()].filter(x=>x.startsWith(state.lang+':')).length;
+ $('#favBtn').textContent=$('#favBtn2').textContent='⭐ گلچین من ('+favN+')';
+ if(state.fav)render();else renderFavBars();
+}
+function renderBmList(){
+ const list=$('#bmList');if(!list||!activeBmKey)return;
+ list.innerHTML=collections.map(c=>{
+  const chk=c.items.includes(activeBmKey)?'checked':'';
+  const cnt=c.items.filter(x=>x.startsWith(state.lang+':')).length;
+  return `<label class="modal-item"><input type="checkbox" data-col-id="${esc(c.id)}" ${chk}><span style="flex:1">${esc(c.name)}</span><span class="muted small">(${cnt})</span></label>`;
+ }).join('');
+}
+function openBmModal(k){
+ activeBmKey=k;
+ const f=byKey.get(k);
+ $('#bmTitle').textContent='افزودن «'+(f?f.n:k)+'» به گلچین:';
+ $('#bmNewName').value='';
+ renderBmList();
+ $('#bmModal').classList.remove('hidden');
+}
+$('#bmClose').onclick=()=>$('#bmModal').classList.add('hidden');
+$('#bmModal').onclick=e=>{if(e.target.id==='bmModal')$('#bmModal').classList.add('hidden')};
+$('#bmList').onchange=e=>{
+ const cb=e.target.closest('[data-col-id]');if(!cb||!activeBmKey)return;
+ const col=collections.find(c=>c.id===cb.dataset.colId);if(!col)return;
+ if(cb.checked){if(!col.items.includes(activeBmKey))col.items.push(activeBmKey)}
+ else{col.items=col.items.filter(x=>x!==activeBmKey)}
+ persist();syncCardStar(activeBmKey);
+};
+$('#bmAddBtn').onclick=()=>{
+ const name=$('#bmNewName').value.trim();
+ if(!name)return toast('لطفاً نام دسته را وارد کنید');
+ if(collections.length>=10)return toast('حداکثر ۱۰ دسته گلچین مجاز است');
+ const id='c'+Date.now();
+ collections.push({id,name,items:activeBmKey?[activeBmKey]:[]});
+ $('#bmNewName').value='';
+ persist();renderBmList();if(activeBmKey)syncCardStar(activeBmKey);
+ toast('دسته «'+name+'» ساخته شد');
+};
+function renderFavBars(){
+ const bars=[$('#favBar1'),$('#favBar2')].filter(Boolean);
+ bars.forEach(bar=>{
+  bar.classList.toggle('hidden',!state.fav);
+  if(!state.fav)return;
+  const totalLang=[...allSavedKeys()].filter(x=>x.startsWith(state.lang+':')).length;
+  const cur=collections.find(c=>c.id===state.favId);
+  let h=`<button class="chip${state.favId==='all'?' active':''}" data-fav-id="all">همه گلچین‌ها (${totalLang})</button>`;
+  h+=collections.map(c=>{
+   const cnt=c.items.filter(x=>x.startsWith(state.lang+':')).length;
+   return `<button class="chip${state.favId===c.id?' active':''}" data-fav-id="${esc(c.id)}">${esc(c.name)} (${cnt})</button>`;
+  }).join('');
+  h+=`<button class="btn" data-fav-act="new" style="padding:6px 10px;font-size:12px">+ دسته جدید</button>`;
+  if(cur){
+   h+=`<button class="btn" data-fav-act="rename" style="padding:6px 10px;font-size:12px" title="تغییر نام دسته">✏️</button>`;
+   if(collections.length>1)h+=`<button class="btn" data-fav-act="del" style="padding:6px 10px;font-size:12px;color:var(--red)" title="حذف دسته">🗑️</button>`;
+  }
+  h+=`<span style="margin-inline-start:auto;display:flex;gap:6px">
+   <button class="btn" data-fav-act="export" style="padding:6px 10px;font-size:12px">⬇ خروجی JSON</button>
+   <button class="btn" data-fav-act="import" style="padding:6px 10px;font-size:12px">⬆ ورود JSON</button>
+  </span>`;
+  bar.innerHTML=h;
+ });
+}
+document.addEventListener('click',e=>{
+ const fb=e.target.closest('[data-fav-id]');
+ if(fb){state.favId=fb.dataset.favId;render();return}
+ const act=e.target.closest('[data-fav-act]');
+ if(!act)return;
+ const t=act.dataset.favAct;
+ if(t==='new'){
+  if(collections.length>=10)return toast('حداکثر ۱۰ دسته گلچین مجاز است');
+  const nm=prompt('نام دسته گلچین جدید را وارد کنید:');
+  if(!nm||!nm.trim())return;
+const id='c'+Date.now();
+collections.push({id,name:nm.trim(),items:[]});
+  state.favId=id;persist();render();toast('دسته جدید اضافه شد');
+ }else if(t==='rename'){
+  const cur=collections.find(c=>c.id===state.favId);if(!cur)return;
+  const nm=prompt('نام جدید برای دسته:',cur.name);
+  if(!nm||!nm.trim())return;
+  cur.name=nm.trim();persist();render();
+ }else if(t==='del'){
+  const cur=collections.find(c=>c.id===state.favId);if(!cur||collections.length<=1)return;
+  if(!confirm('دسته «'+cur.name+'» حذف شود؟'))return;
+  collections=collections.filter(c=>c.id!==cur.id);
+  state.favId='all';persist();render();toast('دسته حذف شد');
+ }else if(t==='export'){
+  const blob=new Blob([JSON.stringify({app_id:APP_ID,type:'font_collections',collections},null,2)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='font-collections.json';a.click();
+  toast('فایل گلچین‌ها دانلود شد');
+ }else if(t==='import'){
+  $('#impFile').click();
+ }
+});
+$('#impFile').onchange=e=>{
+ const file=e.target.files&&e.target.files[0];if(!file)return;
+ const reader=new FileReader();
+ reader.onload=()=>{
+  try{
+   const obj=JSON.parse(String(reader.result||'{}'));
+   const inc=Array.isArray(obj.collections)?obj.collections:null;
+   if(!inc||!inc.length)throw new Error('Invalid');
+   const clean=inc.slice(0,10).map((c,i)=>({id:String(c.id||'imp'+i+'_'+Date.now()),name:String(c.name||'دسته '+(i+1)),items:Array.isArray(c.items)?[...new Set(c.items)]:[]}));
+   if(confirm('آیا دسته‌های فایل جدید جایگزین دسته‌های فعلی شوند؟ (Cancel = ادغام با دسته‌های فعلی)')){
+    collections=clean;
+   }else{
+    for(const nc of clean){
+     const ex=collections.find(x=>x.name===nc.name);
+     if(ex)ex.items=[...new Set([...ex.items,...nc.items])];
+     else if(collections.length<10)collections.push(nc);
+    }
+   }
+   state.favId='all';persist();render();toast('گلچین‌ها با موفقیت وارد شدند');
+  }catch(err){toast('خطا در خواندن فایل JSON')}
+  e.target.value='';
+ };
+ reader.readAsText(file);
+};
 })();
 </script>
 </body>

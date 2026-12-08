@@ -1,3 +1,4 @@
+import base64
 #!/usr/bin/env python3
 """
 Font Specimen build script.
@@ -8,8 +9,8 @@ Reads   data/fonts_fa.json, data/fonts_en.json, config_fonts.json
 Writes  dist/fonts_bundle.json   compact bundle for the app (always)
         dist/build_report.txt    detailed category/license/link stats (always)
         dist/link_issues.txt     links that look like generic homepages (only if issues > 0)
-        dist/index.html          only if template_fonts.html exists; the bundle
-                                 replaces the text  /*__FONT_BUNDLE__*/null
+        dist/index.html          only if template_fonts.html exists
+        index.html               root copy for GitHub Pages (only if template_fonts.html exists)
 
 Source JSON files are never modified.
 """
@@ -20,7 +21,6 @@ from collections import Counter
 from pathlib import Path
 from urllib.parse import urlparse
 
-# فعال‌سازی پشتیبانی از رنگ‌های ANSI در CMD ویندوز
 if os.name == "nt":
     os.system("")
 
@@ -53,7 +53,55 @@ def split_url(u):
     return u, None
 
 
-def build_font(f, lang, issues):
+
+FONT_EXTS = (".woff2", ".woff", ".ttf", ".otf")
+
+def find_repo_font(root: Path, lang: str, fid: str):
+    folder = root / "fonts" / lang
+    if not folder.exists():
+        return None
+    for ext in FONT_EXTS:
+        cand = folder / f"{fid}{ext}"
+        if cand.exists():
+            return f"fonts/{lang}/{cand.name}"
+    fid_low = fid.lower()
+    for p in sorted(folder.iterdir()):
+        if p.is_file() and p.suffix.lower() in FONT_EXTS:
+            stem = p.stem.lower()
+            if stem == fid_low or stem.startswith(fid_low + "-") or stem.startswith(fid_low + "_"):
+                return f"fonts/{lang}/{p.name}"
+    return None
+
+
+PREVIEW_EXTS = {".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml"}
+
+def find_repo_preview(root: Path, lang: str, fid: str):
+    folder = root / "data" / "previews" / lang
+    if not folder.exists():
+        return None
+    for ext, mime in PREVIEW_EXTS.items():
+        cand = folder / f"{fid}{ext}"
+        if cand.exists():
+            b64 = base64.b64encode(cand.read_bytes()).decode("ascii")
+            return f"data:{mime};base64,{b64}"
+    return None
+
+
+PREVIEW_EXTS = {".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml"}
+
+def load_previews_map(data_dir: Path, lang: str):
+    folder = data_dir / "previews" / lang
+    res = {}
+    if not folder.exists():
+        return res
+    for p in folder.iterdir():
+        if p.is_file() and p.suffix.lower() in PREVIEW_EXTS:
+            mime = PREVIEW_EXTS[p.suffix.lower()]
+            b64 = base64.b64encode(p.read_bytes()).decode("ascii")
+            res[p.stem.lower()] = f"data:{mime};base64,{b64}"
+    return res
+
+def build_font(f, lang, issues, svgs=None, root=None, previews=None):
     web = f.get("web") or {}
     wu, g1 = split_url(web.get("url"))
     dl, g2 = split_url(f.get("download_url"))
@@ -87,17 +135,20 @@ def build_font(f, lang, issues):
         "wp": web.get("provider") if mode == "web" else None,
         "wf": web.get("family") if mode == "web" else None,
         "wu": wu,
-        "dl": dl,
+        "furl": find_repo_font(root, lang, f["id"]) if root else None,
+        "img": find_repo_preview(root, lang, f["id"]) if root else None,
+        "dl": dl or (find_repo_font(root, lang, f["id"]) if root else None),
         "buy": buy,
         "by": f.get("foundry"),
         "add": 1 if f.get("added_from") == "research" else None,
         "rv": 1 if f.get("needs_review") else None,
+        "svg": [svgs[f["id"]]["w"], svgs[f["id"]]["h"], svgs[f["id"]]["d"]] if (web.get("provider") != "google" and svgs and f["id"] in svgs) else None,
         "q": " ".join([f["name"], *eq, f.get("foundry") or ""]).lower().strip(),
     }
     return {k: v for k, v in out.items() if v not in (None, "", [])}
 
 
-def build_lang(lang, data, issues):
+def build_lang(lang, data, issues, svgs=None, root=None, previews=None):
     cats = data.get("categories", [])
     cat_ids = {c["id"] for c in cats}
     fonts, seen = [], set()
@@ -107,7 +158,7 @@ def build_lang(lang, data, issues):
         seen.add(f["id"])
         if f.get("category") not in cat_ids:
             print(f"{ORANGE}  [WARN] {lang}: '{f['id']}' has unknown category '{f.get('category')}'{RESET}")
-        fonts.append(build_font(f, lang, issues))
+        fonts.append(build_font(f, lang, issues, svgs, root, previews))
     return {"categories": cats, "fonts": fonts}
 
 
@@ -131,12 +182,15 @@ def main():
     root = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parent
     data_dir, dist = root / "data", root / "dist"
     config = load(root / "config_fonts.json")
+    svgs_path = data_dir / "font_svgs.json"
+    all_svgs = load(svgs_path) if svgs_path.exists() else {}
     issues = []
     report_lines = []
 
     langs = {}
     for lang in LANGS:
-        langs[lang] = build_lang(lang, load(data_dir / f"fonts_{lang}.json"), issues)
+        prev_map = load_previews_map(data_dir, lang)
+        langs[lang] = build_lang(lang, load(data_dir / f"fonts_{lang}.json"), issues, all_svgs.get(lang), root, prev_map)
         report_lines.append(format_stats(lang, langs[lang]))
 
     bundle = {
@@ -173,8 +227,10 @@ def main():
         if PLACEHOLDER not in html:
             sys.exit(f"{RED}[!] placeholder {PLACEHOLDER} not found in template_fonts.html{RESET}")
         safe = payload.replace("</", "<\\/")
-        (dist / "index.html").write_text(html.replace(PLACEHOLDER, safe, 1), encoding="utf-8")
-        print(f"{GREEN}[+] dist/index.html{RESET}")
+        final_html = html.replace(PLACEHOLDER, safe, 1)
+        (dist / "index.html").write_text(final_html, encoding="utf-8")
+        (root / "index.html").write_text(final_html, encoding="utf-8")
+        print(f"{GREEN}[+] dist/index.html & index.html (root){RESET}")
     else:
         print(f"{CYAN}[i] template_fonts.html not found yet; bundle only.{RESET}")
 
