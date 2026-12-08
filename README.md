@@ -3,7 +3,7 @@
 
 یک وب‌اپلیکیشن جامع شامل بیش از **۴۵۰ فونت فارسی و انگلیسی** با قابلیت افزودن فونت‌های شخصی، سیستم گلچین و اجرای آفلاین است.
 
-🌐 **نسخه آنلاین:** [https://github.io](https://github.io)
+🌐 **نسخه آنلاین:** [https://chilaboard.github.io/Font-Specimen/](https://chilaboard.github.io/Font-Specimen/)
 
 ---
 
