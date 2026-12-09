@@ -2,9 +2,9 @@
 
 یک وب‌اپلیکیشن تک‌فایلی و آفلاین برای جست‌وجو، مقایسه و دسته‌بندی بیش از **۴۵۰ فونت فارسی (۱۶۴) و انگلیسی (۲۹۰)** است. در تب اول (**نمایه فونت‌ها**) می‌توانید فونت‌ها را بر اساس دسته‌بندی و نوع مجوز مرور کنید و در تب دوم (**متن من**) عبارت دلخواه خود را با وزن‌ها و اندازه‌های مختلف آزمایش نمایید. همچنین امکان ساخت تا ۱۰ دسته در **⭐ گلچین من** (با خروجی/ورودی JSON) و قابلیت **➕ افزودن فونت** توسط کاربر به همراه خروجی استاندارد برای پیشنهاد فونت‌های جدید در اپ تعبیه شده است.
 
-- 🌐 **نسخه آنلاین (GitHub Pages):** [chilaboard.github.io/Font-Specimen](https://github.io)
+- 🌐 **نسخه آنلاین (GitHub Pages):** [https://chilaboard.github.io/Font-Specimen/](https://chilaboard.github.io/Font-Specimen/)
 - 📖 **دفترچه راهنمای کاربر:** [docs/Font_Specimen_user_manual_app.pdf](docs/Font_Specimen_user_manual_app.pdf)
-- 🖨️ **نسخه‌های چاپی (PDF):** پوشه [`print/`](./print/)
+- 🖨️ **نسخه‌های چاپی (PDF):** پوشه [`print/`](docs/Font_Specimen_user_manual_app.pdf)
 
 ---
 
