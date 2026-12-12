@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>نمایه فونت‌های فارسی و انگلیسی</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236758e8'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='34' fill='%23fff'%3E%D9%81%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap">
 <style>
@@ -56,6 +57,30 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
 #appFrame.mobile-view .data-grid{grid-template-columns:1fr}
 #appFrame.mobile-view .search{flex-basis:100%}
 @media(max-width:640px){#mobBtn{display:none}.shell{padding:12px}.header{flex-direction:column;align-items:stretch}.actions{margin-inline-start:0}.panel{padding:15px}.titles h1{font-size:17px}.data-grid{grid-template-columns:1fr}.search{flex-basis:100%}}
+
+.txt-short{display:none}
+.mob-cats{display:none;gap:8px;margin:0 0 12px}
+.mob-cats select{flex:1;min-width:0}
+.mob-cats select.hidden{display:none}
+.fav-mob-sel{display:none;width:100%}
+.tip-pop{position:fixed;z-index:80;max-width:260px;padding:7px 11px;border-radius:10px;background:var(--panel2);border:1px solid var(--accent);color:var(--ink);font-size:12px;box-shadow:var(--shadow);pointer-events:none;opacity:0;transition:opacity .15s}
+.tip-pop.show{opacity:1}
+#appFrame.mobile-view .txt-full{display:none}
+#appFrame.mobile-view .txt-short{display:inline}
+#appFrame.mobile-view .logo{width:46px;height:46px;flex-basis:46px;font-size:30px}
+#appFrame.mobile-view .header .actions .btn,#appFrame.mobile-view .toolbar .btn{padding:7px 10px;font-size:13px}
+#appFrame.mobile-view #catChips,#appFrame.mobile-view #subChips,#appFrame.mobile-view #catChips2,#appFrame.mobile-view #subChips2{display:none}
+#appFrame.mobile-view .mob-cats{display:flex}
+#appFrame.mobile-view .fav-bar .chip{display:none}
+#appFrame.mobile-view .fav-bar .fav-mob-sel{display:block}
+@media(max-width:640px){
+ .txt-full{display:none}.txt-short{display:inline}
+ .logo{width:46px;height:46px;flex-basis:46px;font-size:30px}
+ .header .actions .btn,.toolbar .btn{padding:7px 10px;font-size:13px}
+ #catChips,#subChips,#catChips2,#subChips2{display:none}
+ .mob-cats{display:flex}
+ .fav-bar .chip{display:none}.fav-bar .fav-mob-sel{display:block}
+}
 </style>
 </head>
 <body>
@@ -64,20 +89,20 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
 <header class="header">
  <div class="identity"><div class="brand-cluster"><div class="logo">🔤</div></div>
   <div class="titles"><h1 id="appTitle"></h1><p id="appSub"></p><a class="brand-link" id="brandLink" target="_blank" rel="noopener"></a></div></div>
- <div class="actions"><button id="themeBtn" class="btn" title="تیره / روشن">🌙</button><button id="mobBtn" class="btn" title="نمای موبایل / دسکتاپ">📱</button>
-  <div class="links-wrap"><button id="linksBtn" class="btn">🔗 پیوندها</button><div id="linksMenu" class="links-menu hidden"></div></div></div>
+ <div class="actions"><button id="hdrLangBtn" class="btn" data-tip="تغییر زبان / Language" title="تغییر زبان">Fa/En</button><button id="themeBtn" class="btn" data-tip="تیره / روشن" title="تیره / روشن">🌙</button><button id="mobBtn" class="btn" data-tip="نمای موبایل / دسکتاپ" title="نمای موبایل / دسکتاپ">📱</button>
+  <div class="links-wrap"><button id="linksBtn" class="btn" data-tip="پیوندها" title="پیوندها">🔗<span class="txt-full"> پیوندها</span></button><div id="linksMenu" class="links-menu hidden"></div></div></div>
 </header>
 <nav class="nav"><button class="tab active" data-view="specimen">🔤 نمایه فونت‌ها</button><button class="tab" data-view="mytext">✍️ متن من</button></nav>
 
 <section id="specimen" class="view active"><div class="panel">
  <div class="section-head"><h2>نمایه فونت‌ها</h2><span class="tool-count" id="count"></span></div>
  <div class="toolbar">
-  <div class="view-switch lang-switch"><button class="btn" data-lang="fa">فارسی</button><button class="btn" data-lang="en">English</button></div>
+  <div class="view-switch lang-switch"><button class="btn" data-lang="fa"><span class="txt-full">فارسی</span><span class="txt-short">Fa</span></button><button class="btn" data-lang="en"><span class="txt-full">English</span><span class="txt-short">En</span></button></div>
   <input class="field search" id="q" type="search" placeholder="جستجوی نام فونت…" autocomplete="off">
   <select class="field" id="licSel"><option value="all">همهٔ مجوزها</option><option value="free">آزاد</option><option value="commercial">تجاری</option></select>
-  <label class="tools2 muted small">اندازه <input type="range" id="sizeR1" min="18" max="48" value="22"> <span id="sizeV1">22</span></label><button class="btn" id="favBtn">⭐ گلچین من</button><button class="btn" id="addFontBtn">➕ افزودن فونت</button><button class="btn" id="expUserFontsBtn" disabled>⬇ خروجی فونت‌های من</button>
+  <label class="tools2 muted small">اندازه <input type="range" id="sizeR1" min="18" max="48" value="22"> <span id="sizeV1">22</span></label><button class="btn" id="favBtn" data-tip="گلچین من">⭐<span class="txt-full"> گلچین من</span></button><button class="btn" id="addFontBtn" data-tip="افزودن فونت">➕<span class="txt-full"> افزودن فونت</span></button><button class="btn" id="expUserFontsBtn" data-tip="خروجی فونت‌های من" disabled>⬇<span class="txt-full"> خروجی فونت‌های من</span></button>
  </div>
- <div id="favBar1" class="fav-bar hidden"></div><div class="chips" id="catChips"></div><div class="chips" id="subChips"></div>
+ <div id="favBar1" class="fav-bar hidden"></div><div class="mob-cats"><select id="catSel" class="field" aria-label="دسته‌بندی"></select><select id="subSel" class="field hidden" aria-label="زیردسته"></select></div><div class="chips" id="catChips"></div><div class="chips" id="subChips"></div>
  <div id="cardsOutput"></div>
 </div></section>
 
@@ -85,12 +110,12 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
  <div class="section-head"><h2>متن من</h2><span class="tool-count" id="count2"></span></div>
  <div class="toolbar" style="margin-bottom:8px"><textarea id="myText" class="field" rows="2" dir="auto" placeholder="متن خودت را اینجا بنویس تا در همهٔ فونت‌های دسته ببینی…"></textarea></div>
  <div class="toolbar">
-  <div class="view-switch lang-switch"><button class="btn" data-lang="fa">فارسی</button><button class="btn" data-lang="en">English</button></div>
+  <div class="view-switch lang-switch"><button class="btn" data-lang="fa"><span class="txt-full">فارسی</span><span class="txt-short">Fa</span></button><button class="btn" data-lang="en"><span class="txt-full">English</span><span class="txt-short">En</span></button></div>
   <label class="tools2 muted small">اندازه <input type="range" id="sizeR" min="14" max="80" value="28"> <span id="sizeV">28</span></label>
-  <button class="btn" id="sampleBtn">جملهٔ نمونه</button>
-  <button class="btn" id="favBtn2">⭐ گلچین من</button>
+  <button class="btn" id="sampleBtn" data-tip="جملهٔ نمونه">📝<span class="txt-full"> جملهٔ نمونه</span></button>
+  <button class="btn" id="favBtn2" data-tip="گلچین من">⭐<span class="txt-full"> گلچین من</span></button>
  </div>
- <div id="favBar2" class="fav-bar hidden"></div><div class="chips" id="catChips2"></div><div class="chips" id="subChips2"></div>
+ <div id="favBar2" class="fav-bar hidden"></div><div class="mob-cats"><select id="catSel2" class="field" aria-label="دسته‌بندی"></select><select id="subSel2" class="field hidden" aria-label="زیردسته"></select></div><div class="chips" id="catChips2"></div><div class="chips" id="subChips2"></div>
  <div id="textOutput" class="t2"></div>
 </div></section>
 <footer id="foot"></footer>
